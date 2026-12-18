@@ -14,6 +14,11 @@ on:
     branches: [main]
     paths: ["site/**", "scripts/**", "curated-jobs.csv", ".github/workflows/site.yml"]
   workflow_dispatch:
+    inputs:
+      linkedin:
+        description: Run the LinkedIn searches now, even if they ran in the last 20 hours
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -47,7 +52,7 @@ jobs:
         env:
           # Optional. With this secret set, the LinkedIn searches in scripts/job_sources.json run once a day through Apify.
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python3 scripts/fetch_jobs.py
+        run: python3 scripts/fetch_jobs.py ${{ inputs.linkedin && '--linkedin' || '' }}
       - name: Commit the refreshed feed
         if: github.event_name != 'push'
         run: |
