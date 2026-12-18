@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job tracker</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#tbl">Skip to the roles</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a class="on" href="jobs.html" aria-current="page">Jobs</a><a href="people.html">People</a><a href="messages.html">Messages</a><a href="resume.html">Resume</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Job tracker</h2><p id="gen">Loading the feed…</p></div>
+<div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="addJob">+ Add a role</button></div>
+<div class="filters" id="filters" role="group" aria-label="Filters"></div>
+<div class="count-line" id="count" aria-live="polite"></div>
+<nav class="pager" id="pagerTop" aria-label="Pages of roles"></nav>
+<div class="tablewrap" id="tbl" tabindex="-1"><table><thead><tr>
+<th class="no" scope="col">#</th>
+<th data-k="score"><button type="button">Fit<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="company"><button type="button">Company<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="title"><button type="button">Role<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="location"><button type="button">Location<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="first_seen"><button type="button">Age<span class="arr" aria-hidden="true"></span></button></th>
+<th class="plain">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+<nav class="pager" id="pagerBot" aria-label="Pages of roles (bottom)"></nav>
+<details open><summary>Target firms: careers pages and searches</summary>
+<p class="mute st">Most consulting firms post on their own careers sites, which have no public feed. Check your dream firms here weekly, and add anything relevant with <b>+ Add a role</b>. The list is in <code>site/data/firms.json</code>.</p>
+<div class="filters inline" id="firmFilters" role="group" aria-label="Firm filters"></div>
+<div id="firms"></div></details>
+<details><summary>Search the big boards</summary>
+<p class="mute st">Each link opens the site's own search for senior strategy roles, newest first where the site supports it.</p>
+<div id="links"></div></details>
+<details><summary>Feed sources and status</summary><div id="src" class="st"></div></details>
+<p class="note">Fit score = seniority (Associate Director / Principal highest), location (Delhi NCR and Bengaluru highest, then Gulf, Singapore and London), sector (energy, climate, industrials) and firm tier. It is a sorting aid, not a verdict. Your statuses (Saved / Applied / Interview / Offer / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone; it is hidden by default.</p>
+<dialog id="mdlg" aria-labelledby="mt"><form method="dialog" id="mform"><h3 id="mt">Add a role</h3>
+<p class="st mute">For a role you found elsewhere (a firm's careers page, LinkedIn, a headhunter, a referral). It is kept in this browser and shows in the table whatever the filters. Paste the description to use it in Resume and Messages.</p>
+<div class="fields"><div><label for="mco">Company *</label><input type="text" id="mco" required maxlength="120" list="firmNames"></div>
+<div><label for="mti">Role *</label><input type="text" id="mti" required maxlength="200"></div>
+<div><label for="mlo">Location</label><input type="text" id="mlo" maxlength="120" placeholder="Gurugram, hybrid"></div>
+<div><label for="mcat">Type</label><select id="mcat"><option value="consult">Consulting firm</option><option value="energy">Energy / climate consultancy</option><option value="inhouse">In-house strategy / BD</option><option value="other">Other</option></select></div>
+<div class="full"><label for="mur">Link to the posting</label><input type="text" id="mur" maxlength="500" placeholder="https://"></div>
+<div class="full"><label for="mde">Job description (optional, for Resume and Messages)</label><textarea id="mde" rows="5" maxlength="12000"></textarea></div>
+<div class="full"><label for="mno">Note (optional)</label><input type="text" id="mno" maxlength="300" placeholder="Via headhunter..., referral from..., closes on..."></div></div>
+<datalist id="firmNames"></datalist>
+<p class="st err" id="merr" role="alert"></p>
+<div class="row"><button type="button" class="del link danger" id="mdel">Delete</button><button type="button" id="mcancel">Cancel</button><button class="primary" id="msave" value="ok">Save</button></div></form></dialog>
+<script src="assets/sync.js"></script><script src="assets/jobs.js"></script></body></html>

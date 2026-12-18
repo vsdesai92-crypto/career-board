@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>People and referrals</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#ptbl">Skip to the people</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Jobs</a><a class="on" href="people.html" aria-current="page">People</a><a href="messages.html">Messages</a><a href="resume.html">Resume</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>People and referrals</h2><p>Partners, alumni, former colleagues, clients and headhunters: who you have asked, who owes you a reply, and when to follow up.</p></div>
+<div class="stats" id="stats" aria-live="polite"></div><button type="button" class="primary" id="addP">+ Add a person</button></div>
+<div class="filters" id="pfilters" role="group" aria-label="Filters"></div>
+<div class="count-line" id="pcount" aria-live="polite"></div>
+<div class="tablewrap" id="ptbl" tabindex="-1"><table><thead><tr>
+<th data-k="name"><button type="button">Person<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="rel"><button type="button">How you know them<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="stage"><button type="button">Stage<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="last"><button type="button">Last contact<span class="arr" aria-hidden="true"></span></button></th>
+<th data-k="next"><button type="button">Follow up<span class="arr" aria-hidden="true"></span></button></th>
+<th class="plain">Role</th><th class="plain">Actions</th></tr></thead><tbody id="prows"></tbody></table></div>
+<div class="tools"><span class="grow"></span>
+<button id="pexp" class="ghost" title="Download a backup of your contacts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Export</button>
+<button id="pimp" class="ghost" title="Load a backup file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 20h16"/></svg>Import</button>
+<input id="pfile" type="file" accept="application/json" hidden></div>
+<p class="note">Saved in this browser only (and in your own Google Sheet if <b>Sheet sync</b> is on). The site is public, so names never go into the repository. Tip: ask for a referral <b>before</b> you apply; most firms credit the referrer only if the referral comes first.</p>
+<dialog id="pdlg" aria-labelledby="pt"><form method="dialog" id="pform"><h3 id="pt">Person</h3>
+<div class="fields"><div><label for="pn">Name *</label><input type="text" id="pn" required maxlength="120"></div>
+<div><label for="pf">Firm</label><input type="text" id="pf" maxlength="120" list="firmNames"></div>
+<div><label for="pti">Their title</label><input type="text" id="pti" maxlength="120" placeholder="Partner, Energy practice"></div>
+<div><label for="pr">How you know them</label><select id="pr"></select></div>
+<div><label for="ps">Stage</label><select id="ps"></select></div>
+<div><label for="pj">Role it is about</label><select id="pj"><option value="">None</option></select></div>
+<div><label for="pl">Last contact</label><input type="date" id="pl"></div>
+<div><label for="pnx">Follow up on</label><input type="date" id="pnx"></div>
+<div class="full"><label for="pu">LinkedIn or email</label><input type="text" id="pu" maxlength="300" placeholder="https://www.linkedin.com/in/..."></div>
+<div class="full"><label for="pno">Notes</label><textarea id="pno" rows="3" maxlength="1500"></textarea></div></div>
+<datalist id="firmNames"></datalist>
+<p class="st err" id="perr" role="alert"></p>
+<div class="row"><button type="button" class="del link danger" id="pdel">Delete</button><button type="button" id="pcancel">Cancel</button><button class="primary" value="ok">Save</button></div></form></dialog>
+<script src="assets/sync.js"></script><script src="assets/people.js"></script></body></html>

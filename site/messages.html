@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cover notes and messages</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#out">Skip to the message</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Jobs</a><a href="people.html">People</a><a class="on" href="messages.html" aria-current="page">Messages</a><a href="resume.html">Resume</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Cover notes and messages</h2><p>Pick a role and, if you like, a person. Get a cover note, referral request, note to a partner, headhunter intro, follow-up or thank-you, built only from facts in your baseline resume.</p></div></div>
+<div class="rb">
+<div class="rb-left">
+<section class="rc-card" aria-labelledby="h-type"><h3 id="h-type">1. Message</h3>
+<div class="seg wrap" id="tseg" role="group" aria-label="Message type"></div>
+<p class="st mute" id="tdesc"></p></section>
+<section class="rc-card" aria-labelledby="h-job"><h3 id="h-job">2. Role</h3>
+<label class="sr" for="jq">Search roles</label><input type="search" id="jq" placeholder="Search roles in the tracker (company or title)" autocomplete="off">
+<ul class="rb-list" id="jlist" role="listbox" aria-label="Matching roles"></ul>
+<div class="fields"><div><label for="jco">Company</label><input type="text" id="jco" maxlength="120"></div><div><label for="jti">Role</label><input type="text" id="jti" maxlength="200"></div></div>
+<label for="jd" class="st mute">Job description (filled in when you pick a role with a saved description, or paste one; used to pick your most relevant evidence)</label>
+<textarea id="jd" rows="6" placeholder="Paste the job posting here (optional for headhunter notes)"></textarea></section>
+<section class="rc-card" aria-labelledby="h-per"><h3 id="h-per">3. Person (optional)</h3>
+<label class="sr" for="per">Person</label><select id="per"><option value="">No one in particular</option></select>
+<div class="fields"><div><label for="pfn">First name</label><input type="text" id="pfn" maxlength="60" placeholder="Hiring team"></div><div><label for="prel">How you know them</label><select id="prel"></select></div></div></section>
+<section class="rc-card" aria-labelledby="h-you"><h3 id="h-you">4. You</h3>
+<div class="seg" id="bseg" role="group" aria-label="Baseline"><button type="button" data-b="consulting">Consulting</button><button type="button" data-b="inhouse">In-house strategy</button></div>
+<p class="st mute" id="bstat"></p>
+<label for="why">Why this firm or role (your own words; one or two lines)</label><textarea id="why" rows="2" maxlength="600" placeholder="e.g. Your energy transition practice's work with Indian steel and power companies is where I have spent the last three years."></textarea>
+<label for="extra">Anything else to mention (optional)</label><input type="text" id="extra" maxlength="300" placeholder="e.g. Available to start in March; open to relocating to Dubai">
+<label for="search">Your search in one line (used in headhunter notes)</label><input type="text" id="search" maxlength="300"></section>
+</div>
+<aside class="rb-right" aria-labelledby="h-out"><section class="rc-card"><div class="rb-pvhead"><h3 id="h-out">Draft</h3><span><button type="button" id="copy" disabled>Copy</button> <button type="button" class="primary" id="gen" disabled>Write</button></span></div>
+<p class="st mute" id="ostat">Pick a message type and a role.</p>
+<label class="sr" for="out">Message text</label><textarea id="out" rows="18" placeholder="The draft appears here. Edit it freely before you send it."></textarea>
+<ul class="rc-list st" id="onotes"></ul>
+<div class="rc-act"><button type="button" class="ghost" id="logit" disabled>Log as sent to this person</button></div>
+<details class="rb-api"><summary>Optional: write it with Claude</summary>
+<p class="st mute">Uses the same API key and setting as the Resume page (kept in this browser only). When it is on, <b>Write</b> sends your baseline resume, the job description and the fields above to Anthropic, and Claude writes the message in natural prose. Claude may only use facts in your baseline; any number that is not in your baseline or the posting is flagged.</p>
+<label class="check st"><input type="checkbox" id="aon"> Use Claude for messages</label><p class="st mute" id="akeyst"></p></details>
+<p class="st mute">Offline mode fills a template with your two or three most relevant bullets for this posting. Anything in [square brackets] is for you to write before sending.</p></section></aside>
+</div>
+<script src="assets/resumecheck.js"></script><script src="assets/messages.js"></script><script src="assets/messagesui.js"></script></body></html>

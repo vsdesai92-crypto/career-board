@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Career board</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#board">Skip to the board</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a class="on" href="index.html" aria-current="page">Kanban</a><a href="jobs.html">Jobs</a><a href="people.html">People</a><a href="messages.html">Messages</a><a href="resume.html">Resume</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Plan board</h2><p>Drag cards between columns, or use the arrows on a card. Click a card to edit it.</p></div>
+<div class="stats" id="stats" aria-live="polite"></div></div>
+<div class="tools"><label class="sr" for="fLabel">Filter by label</label><select id="fLabel"><option value="">All labels</option></select>
+<label class="sr" for="q">Search cards</label><input id="q" type="search" placeholder="Search cards">
+<span class="grow"></span>
+<button id="exp" class="ghost" title="Download a backup of the board"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Export</button>
+<button id="imp" class="ghost" title="Load a backup file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M4 20h16"/></svg>Import</button>
+<button id="rst" class="ghost danger" title="Replace the board with the starter cards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reset</button>
+<input id="file" type="file" accept="application/json" hidden></div>
+<main class="board" id="board" tabindex="-1"></main>
+<p class="note">Saved in this browser only. Nothing is sent anywhere unless you turn on <b>Sheet sync</b>, which copies the board to your own Google Sheet. Use <b>Export</b> to back it up or move it to another device.</p>
+<dialog id="dlg" aria-labelledby="dt"><form method="dialog" id="form"><h3 id="dt">Card</h3>
+<label for="title">Title</label><input type="text" id="title" required maxlength="200">
+<div class="fields"><div><label for="label">Label</label><select id="label"></select></div>
+<div><label for="col">Column</label><select id="col"></select></div>
+<div><label for="due">Due date</label><input type="date" id="due"></div>
+<div style="align-self:end"><label class="check"><input type="checkbox" id="star"> Priority</label></div>
+<div class="full"><label for="notes">Notes</label><textarea id="notes" rows="3" maxlength="1000"></textarea></div></div>
+<div class="row"><button type="button" class="del link danger" id="del">Delete</button><button type="button" id="cancel">Cancel</button><button class="primary" id="ok" value="ok">Save</button></div></form></dialog>
+<script src="assets/sync.js"></script><script src="assets/kanban.js"></script></body></html>

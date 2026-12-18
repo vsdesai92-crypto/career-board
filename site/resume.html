@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume builder</title><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f766e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Career"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/app.css"></head><body>
+<a class="skip-link" href="#res">Skip to the results</a>
+<header class="top"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg></span>Career board</div>
+<nav class="tabs" aria-label="Pages"><a href="index.html">Kanban</a><a href="jobs.html">Jobs</a><a href="people.html">People</a><a href="messages.html">Messages</a><a class="on" href="resume.html" aria-current="page">Resume</a></nav>
+<div class="bar"></div></header>
+<div class="page-head"><div><h2>Resume builder</h2><p>Pick a baseline, pick a job, see how well they match, then build a one-page resume for that job and download the PDF.</p></div></div>
+<div class="rb">
+<div class="rb-left">
+<section class="rc-card" aria-labelledby="h-base"><h3 id="h-base">1. Baseline resume</h3>
+<div class="seg" id="bseg" role="group" aria-label="Baseline"><button type="button" data-b="consulting">Consulting</button><button type="button" data-b="inhouse">In-house strategy</button></div>
+<p class="st mute" id="bstat"></p>
+<div class="rc-act"><button type="button" id="bimp">Import baseline file</button><button type="button" class="ghost" id="bexp">Export</button><button type="button" class="ghost danger" id="brm">Remove</button></div>
+<input type="file" id="bfile" accept="application/json,.json" hidden>
+<p class="st mute">Import <code>baseline-consulting.json</code> and <code>baseline-inhouse.json</code> once on each device (they are in the <code>resumes/</code> folder of your private repo). They are kept in this browser only and are never part of the public site.</p></section>
+<section class="rc-card" aria-labelledby="h-job"><h3 id="h-job">2. Job</h3>
+<label class="sr" for="jq">Search roles</label><input type="search" id="jq" placeholder="Search roles with a saved description (company or title)" autocomplete="off">
+<ul class="rb-list" id="jlist" role="listbox" aria-label="Matching roles"></ul>
+<p class="st" id="jsel"></p>
+<label for="jd" class="st mute">Job description (filled in when you pick a role, or paste one)</label>
+<textarea id="jd" rows="9" placeholder="Paste the full job posting here"></textarea>
+<div class="rc-act"><span class="mute st" id="jdn"></span><button type="button" class="ghost" id="clj">Clear</button></div></section>
+<section class="rc-card" aria-labelledby="h-res"><h3 id="h-res">3. Match report</h3><div id="res" aria-live="polite"></div>
+<div class="rc-act"><button type="button" class="primary" id="build" disabled>Build resume for this job</button><span class="st mute" id="bhint">Pick a baseline and paste or pick a job first.</span></div></section>
+</div>
+<aside class="rb-right" aria-labelledby="h-pv"><section class="rc-card"><div class="rb-pvhead"><h3 id="h-pv">Tailored resume</h3><button type="button" class="primary" id="pdf" disabled>Download PDF</button></div>
+<p class="st mute" id="pvstat">Nothing built yet.</p>
+<div class="pv-wrap" id="pvw"><div id="pv" class="pv-empty">The preview appears here after you build.</div></div>
+<label for="fb" class="st"><b>Your feedback</b> <span class="mute">one instruction per line</span></label>
+<textarea id="fb" rows="4" placeholder="emphasise market entry, steel&#10;drop smart meter&#10;add skill Due diligence&#10;summary: your own summary text&#10;shorter"></textarea>
+<div class="rc-act"><button type="button" id="regen" disabled>Apply feedback</button></div>
+<ul class="rc-list st" id="pvnotes"></ul>
+<details class="rb-api"><summary>Optional: rewrite with Claude</summary>
+<p class="st mute">Off by default. If you add your own Anthropic API key, Build and Apply feedback send your baseline resume, the job description and your feedback to Anthropic, and Claude rewrites the wording to fit the job, in place of the offline rules. The key is kept in this browser only and is also used by the Messages page. Claude may only use facts already in your baseline; any number or skill it adds is flagged. Each build costs a few cents of API credit.</p>
+<label class="st" for="akey">API key</label><input type="password" id="akey" autocomplete="off" spellcheck="false" placeholder="sk-ant-...">
+<label class="st" for="amodel">Model</label><input type="text" id="amodel" value="claude-sonnet-5-5">
+<label class="check st"><input type="checkbox" id="aon"> Use Claude when building</label></details>
+<p class="st mute">The resume is built only from facts in your baseline. Offline mode reorders, trims and emphasises; it never invents. Tick only skills you have really used. ₹ is written as INR in the PDF because the PDF font has no rupee sign.</p></section></aside>
+</div>
+<script src="assets/vendor/jspdf.umd.min.js"></script><script src="assets/resumecheck.js"></script><script src="assets/resumebuild.js"></script><script src="assets/resume.js"></script></body></html>

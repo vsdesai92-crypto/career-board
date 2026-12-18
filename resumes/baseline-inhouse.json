@@ -1,0 +1,151 @@
+{
+ "name": "Varun Desai",
+ "contact": {
+  "email": "vsdesai92@gmail.com",
+  "phone": "+91-9900502123",
+  "location": "",
+  "links": [
+   {
+    "label": "linkedin.com/in/vsdesai",
+    "url": "https://www.linkedin.com/in/vsdesai/"
+   }
+  ]
+ },
+ "summary": "Strategy and business development leader with 10 years across India and the USA in energy and utilities, oil and gas, metals and mining, and new energy. Senior Manager at Xynteo leading two programmes and a team of up to 8. Built the market entry strategy and business case behind a top-3 Indian steel maker's ₹1,000 crore by-products business, built investment cases for 3+ new energy projects worth $100M+, and sized a $10B+ energy-storage market for a global oil major. Originated ₹5 crore+ in funded engagements and won $2M+ in multi-partner projects; experienced in CXO, investor, and government engagement and multi-party partnerships.",
+ "experience": [
+  {
+   "head": "Xynteo, Gurugram | Senior Manager (2025–Present), Manager (2024)",
+   "sub": "Strategy, Business Development & Partnerships",
+   "dates": "Jan 2024 – Present",
+   "bullets": [
+    "Enabled one of India's top-3 steel makers to launch a ₹1,000 crore by-products business – led a 4-member team on market entry strategy and business case: market sizing, competitor benchmarking, segment prioritisation, contract manufacturing structure and financial viability.",
+    "Secured ~$275K to launch the UK–India Green Corridor Cleantech Bridge – brought in a metals and mining major as anchor funder, followed by a philanthropic fund; corridor now spans 5+ partners.",
+    "Originated ₹5 crore+ in funded engagements from corporate, PE, impact, and philanthropic clients, converting early conversations into scoped mandates.",
+    "Identified 50+ value-creation opportunities across 10+ portfolio companies of a leading PE fund through an India–EU FTA risk and opportunity assessment that fed into portfolio plans.",
+    "Mobilised ~$10M in follow-on funding (~20× leverage) for 15+ technology companies by designing a commercialisation programme and deploying ~$500K of catalytic capital to take them to deployment-ready pilots (TRL 4–7).",
+    "Lead two flagship programmes – Energy Leap and the UK–India Green Corridor – with $500K+ budgets, 10+ partner organisations, and a team of up to 8.",
+    "Won a $400K+ Energy Leap workstream by converting interest from a leading impact fund into a funded engagement."
+   ]
+  },
+  {
+   "head": "Xynteo India, Gurugram | Senior Consultant",
+   "sub": "",
+   "dates": "Apr 2023 – Dec 2023",
+   "bullets": [
+    "Built investment cases for 3+ new energy projects worth $100M+ combined, informing senior leadership's go/no-go decisions.",
+    "Sized a $10B+ addressable market for a global oil major entering energy storage – co-led competitor and technology assessment and the financial case; client shortlisted priority segments and partners.",
+    "Shaped a global energy major's entry into compressed-biogas retail in India – evaluated 5 business models, shortlisting 2 models and 4 priority regions.",
+    "Designed trading models for round-the-clock renewable contracts for a major power trader, assessing market size, viability, and risk."
+   ]
+  },
+  {
+   "head": "GTI Energy, Chicago, USA | Project Manager",
+   "sub": "",
+   "dates": "Jun 2016 – Dec 2022",
+   "bullets": [
+    "Led new-fuels demand strategy for a large regional U.S. utility – sized 5 market pathways and identified priority off-takers; client advanced a pilot pathway.",
+    "Won $2M+ across 7+ multi-partner projects with 10+ partners – led proposals, commercial agreements, and delivery.",
+    "Delivered a projected $60M+ in savings for a U.S. gas utility as project manager for a 10k+ AI-driven smart meter rollout (emergency response, predictive maintenance, real-time analytics).",
+    "Managed a $1.5M grant portfolio funded by a utility consortium and the U.S. DOE across 3+ projects, advancing technologies to pilot and certification.",
+    "Built predictive risk models for U.S. pipeline infrastructure that fed into industry safety guidance."
+   ]
+  }
+ ],
+ "projects": [],
+ "pubTitle": "Speaking & Publications",
+ "publications": [
+  {
+   "text": "Speaker, MNRE Green Hydrogen Conference, New Delhi (Sept 2025)"
+  },
+  {
+   "text": "Speaker, GGGI Green Hydrogen Webinar (Apr 2026)"
+  },
+  {
+   "text": "Guest Lecturer on Strategies for Cleantech adoption, IIM Amritsar (Sept 2026)"
+  },
+  {
+   "text": "Author of several publications"
+  }
+ ],
+ "skills": [
+  {
+   "label": "Strategy & Problem Solving",
+   "items": [
+    "Growth strategy",
+    "Market entry",
+    "Market sizing",
+    "Competitor benchmarking",
+    "Hypothesis-driven analysis"
+   ]
+  },
+  {
+   "label": "Commercial & Financial Analysis",
+   "items": [
+    "Financial modelling",
+    "Business cases",
+    "Unit economics",
+    "Investment and risk assessment"
+   ]
+  },
+  {
+   "label": "Capital & Partnerships",
+   "items": [
+    "Catalytic and philanthropic capital",
+    "Grant portfolios",
+    "Multi-party partnerships"
+   ]
+  },
+  {
+   "label": "Business Development",
+   "items": [
+    "₹5 crore+ originated",
+    "Client origination",
+    "Proposal development",
+    "Pipeline management"
+   ]
+  },
+  {
+   "label": "Leadership & Stakeholder Management",
+   "items": [
+    "Team leadership",
+    "Programme delivery",
+    "CXO, investor, and government engagement"
+   ]
+  },
+  {
+   "label": "Industries",
+   "items": [
+    "Energy and utilities",
+    "Oil and gas",
+    "Metals and mining",
+    "Chemicals",
+    "Private equity"
+   ]
+  },
+  {
+   "label": "Analytics & AI",
+   "items": [
+    "AI-assisted research",
+    "Scenario modelling",
+    "Performance analytics"
+   ]
+  }
+ ],
+ "education": [
+  {
+   "degree": "MBA",
+   "school": "Indian Institute of Management Ahmedabad (IIMA)",
+   "dates": "2022–2023"
+  },
+  {
+   "degree": "MS, Mechanical Engineering",
+   "school": "Arizona State University (ASU)",
+   "dates": "2014–2016"
+  },
+  {
+   "degree": "BE, Mechanical Engineering",
+   "school": "PES Institute of Technology, Bangalore",
+   "dates": "2010–2014"
+  }
+ ]
+}
