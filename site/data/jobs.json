@@ -1,5 +1,104 @@
 {
- "generated_at": "2026-12-18T12:08:24+00:00",
- "sources": [],
+ "generated_at": "2026-12-18T12:36:16+00:00",
+ "sources": [
+  {
+   "name": "Shell",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "bp",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Hitachi Energy",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Oliver Wyman",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "ICF",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Guidehouse",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "ERM",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Wood Mackenzie",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Schneider Electric",
+   "ats": "workday",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 429 (check the board details)"
+  },
+  {
+   "name": "Dalberg Advisors",
+   "ats": "greenhouse",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 404 (check the board details)"
+  },
+  {
+   "name": "Sia Partners",
+   "ats": "greenhouse",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 404 (check the board details)"
+  },
+  {
+   "name": "Redseer Strategy Consultants",
+   "ats": "lever",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 404 (check the board details)"
+  },
+  {
+   "name": "Octopus Energy",
+   "ats": "ashby",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 404 (check the board details)"
+  },
+  {
+   "name": "Form Energy",
+   "ats": "greenhouse",
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 404 (check the board details)"
+  }
+ ],
  "jobs": []
 }
