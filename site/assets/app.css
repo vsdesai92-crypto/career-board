@@ -287,3 +287,4 @@ td.acts a{font-weight:500}
 @media (max-width:640px){.sb-row>label,.sb-l{min-width:100%}.sb-row select,.sb-row input{max-width:none}.inrow{flex-wrap:wrap}.inrow button{width:100%}}
 .row-l{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 a.bmk{display:inline-flex;align-items:center;min-height:38px;padding:0 1rem;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;cursor:grab}
+.b-li{background:#e8f0fb;color:#0a66c2;border-color:transparent}:root[data-theme=dark] .b-li{background:#10263f;color:#7cb4f0}

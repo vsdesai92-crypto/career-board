@@ -10,7 +10,7 @@ var LEVEL_NAME={target:'AD / Principal level',near:'Manager level',above:'Partne
 var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 var manual=[];try{manual=JSON.parse(localStorage.getItem(MKEY))||[]}catch(e){}
 function saveManual(){try{localStorage.setItem(MKEY,JSON.stringify(manual))}catch(e){}}
-var f={cat:'',region:'mine',q:'',fresh:false,hideNear:false,hideSkip:true,hideStale:true,closed:false,mine:false,wide:false,sort:'score',dir:-1};
+var f={cat:'',region:'mine',q:'',fresh:false,hideNear:false,hideSkip:true,hideStale:true,closed:false,mine:false,wide:false,li:false,sort:'score',dir:-1};
 var firms=[],tierOf={},ff='';
 var PAGE=50,page=1,data={jobs:[],sources:[]};
 var $=function(id){return document.getElementById(id)};
@@ -64,11 +64,12 @@ function firmPanel(){
 function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);list.forEach(function(x){var b=el('button',f[key]===x[0]?'on':'',x[1]);b.type='button';b.setAttribute('aria-pressed',f[key]===x[0]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
 function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.type='button';b.setAttribute('aria-pressed',!!f[key]);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
 function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat','Role type');chips(h,REGIONS,'region','Location');
-  toggle(h,'fresh','New in 7 days');toggle(h,'wide','Broader roles');toggle(h,'hideNear','Hide manager-level');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'mine','Added by me only');
+  toggle(h,'fresh','New in 7 days');toggle(h,'wide','Broader roles');toggle(h,'hideNear','Hide manager-level');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'li','LinkedIn only');toggle(h,'mine','Added by me only');
   var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;page=1;rows()};h.appendChild(q)}
 function inRegion(r){switch(f.region){case 'mine':return r==='ncr'||r==='blr'||r==='hub'||r==='remote';case 'core':return r==='ncr'||r==='blr';case 'india':return r==='ncr'||r==='blr'||r==='india';case 'abroad':return r==='hub'||r==='abroad';default:return true}}
 function pass(j){
   if(f.mine&&!j.manual)return false;
+  if(f.li&&j.source!=='linkedin'&&!/linkedin\.com/.test(j.url||''))return false;
   if(!f.closed&&j.closed_on)return false;
   if(!j.manual){
     if(f.cat&&j.category!==f.cat)return false;
@@ -95,6 +96,7 @@ function rows(){
     if(j.manual){var eb=el('button','link st','Added by me · Edit');eb.type='button';eb.onclick=function(){openDlg(j)};c.appendChild(eb)}
     else if(j.curated)c.appendChild(el('div','mute st','from curated list'));
     else if(j.live)c.appendChild(el('div','mute st','followed board, live'));
+    else if(j.source==='linkedin')c.appendChild(el('span','badge b-li','LinkedIn'));
     tr.appendChild(c);
     var r=el('td'),u=safeUrl(j.url),t;if(u){t=ext(el('a','',j.title));t.href=u}else t=el('span','',j.title);
     r.appendChild(t);if(CAT_BADGE[j.category]){r.appendChild(document.createTextNode(' '));r.appendChild(el('span','badge b-'+j.category,CAT_BADGE[j.category]))}
@@ -174,6 +176,6 @@ fetch('data/firms.json',{cache:'no-cache'}).then(function(r){return r.json()}).t
   var dl=$('firmNames');firms.forEach(function(x){var o=el('option');o.value=x.name;dl.appendChild(o)});
   manual.forEach(function(j){j.score=scoreOf(j)});firmPanel();rows();fromHash()}).catch(function(){$('firms').textContent='Could not load data/firms.json.';fromHash()});
 fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;data.jobs=manual.concat(data.jobs||[]).concat(live);
-  $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
+  var nli=(j.jobs||[]).filter(function(x){return x.source==='linkedin'}).length;$('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC'+(j.linkedin_ran_at?'; LinkedIn searches '+j.linkedin_ran_at.slice(0,16).replace('T',' ')+' UTC ('+nli+' roles, tick LinkedIn only to see them)':'')+'. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
  .catch(function(e){data={jobs:manual.slice(),sources:[]};$('gen').textContent='Could not load data/jobs.json ('+e.message+'). If you opened the file directly, serve the folder (python3 -m http.server).';draw()});
 })();

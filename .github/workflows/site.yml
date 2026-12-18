@@ -63,6 +63,8 @@ jobs:
       - name: Check that nothing private is in the published folder
         run: |
           if grep -rIl --exclude-dir=vendor -e "9900502123" -e "@gmail.com" site/; then echo "Personal details found in site/ - not publishing"; exit 1; fi
+      - name: Make browsers load the new files after each deploy
+        run: sed -i -E "s#(src|href)=\"(assets/[^\"?]+\.(js|css))\"#\1=\"\2?v=${GITHUB_SHA::8}\"#g" site/*.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
