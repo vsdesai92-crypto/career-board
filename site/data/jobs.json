@@ -1,5 +1,6 @@
 {
- "generated_at": "2026-12-18T13:25:48+00:00",
+ "generated_at": "2026-12-18T14:09:20+00:00",
+ "linkedin_ran_at": "2026-12-18T14:09:20+00:00",
  "sources": [
   {
    "name": "Baringa",
@@ -77,9 +78,162 @@
    "status": "ok",
    "count": 1,
    "error": ""
+  },
+  {
+   "name": "LinkedIn: associate director strategy, Gurugram, Haryana, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 20,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: associate director strategy, Bengaluru, Karnataka, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 17,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: head of strategy, Gurugram, Haryana, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 7,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: head of strategy, Bengaluru, Karnataka, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 7,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: principal consultant energy, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 10,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: corporate development director, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 11,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: energy transition strategy, India",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 11,
+   "error": ""
+  },
+  {
+   "name": "LinkedIn: strategy director energy, United Arab Emirates",
+   "ats": "linkedin",
+   "status": "ok",
+   "count": 14,
+   "error": ""
   }
  ],
  "jobs": [
+  {
+   "id": "linkedin:4503974882",
+   "company": "Alvarez & Marsal",
+   "title": "Director - GDN Advisory, Global Capability Center",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-gdn-advisory-global-capability-center-at-alvarez-marsal-4503974882",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4479068288",
+   "company": "D. E. Shaw India Private Limited",
+   "title": "Associate Director/Director - GenAI Business Strategy & Transformation",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/associate-director-director-genai-business-strategy-transformation-at-d-e-shaw-india-private-limited-4479068288",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4479504372",
+   "company": "Hilton",
+   "title": "Commercial Director | Conrad Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/commercial-director-conrad-bengaluru-at-hilton-4479504372",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4469721038",
+   "company": "Hyatt",
+   "title": "Food & Beverage Director – Strategy & Performance",
+   "location": "Gurgaon, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/food-beverage-director-%E2%80%93-strategy-performance-at-hyatt-4469721038",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4487704972",
+   "company": "Mashreq",
+   "title": "Vice President - Technology- Transformation",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/vice-president-technology-transformation-at-mashreq-4487704972",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503788324",
+   "company": "Mavenir",
+   "title": "Director, Commercial Strategy & Pricing, NeoCloud & Sovereign AI",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-commercial-strategy-pricing-neocloud-sovereign-ai-at-mavenir-4503788324",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
   {
    "id": "lever:paytm:405b278f-a8f4-4b73-91ad-465da86466db",
    "company": "Paytm",
@@ -94,7 +248,72 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4491611023",
+   "company": "People Konnect",
+   "title": "VP- Investment Banking",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/vp-investment-banking-at-people-konnect-4491611023",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4485094964",
+   "company": "SITA",
+   "title": "Business Development Director",
+   "location": "Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/business-development-director-at-sita-4485094964",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502924252",
+   "company": "SmartQ",
+   "title": "Vice President - Business Development",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/vice-president-business-development-at-smartq-4502924252",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502930228",
+   "company": "ALDAR",
+   "title": "Vice President – Portfolio Management (Industrial & Logistics)",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/vice-president-%E2%80%93-portfolio-management-industrial-logistics-at-aldar-4502930228",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 90,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5045409101",
@@ -110,7 +329,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5045425101",
@@ -126,7 +345,40 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4499087577",
+   "company": "Etihad",
+   "title": "Head of Commercial - Cargo",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/head-of-commercial-cargo-at-etihad-4499087577",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 86,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4500627570",
+   "company": "Madison Pearl",
+   "title": "Head of Origination (Investment Banking) - Middle East",
+   "location": "Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/head-of-origination-investment-banking-middle-east-at-madison-pearl-4500627570",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 71,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:rondo-energy:4718583006",
@@ -142,7 +394,207 @@
    "curated": false,
    "score": 86,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503941840",
+   "company": "Eucloid Data Solutions",
+   "title": "Principal/Senior Principal Data Consultant",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/principal-senior-principal-data-consultant-at-eucloid-data-solutions-4503941840",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 85,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503943757",
+   "company": "InfoWryt Solutions LLP",
+   "title": "Unit Head-Hospital",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/unit-head-hospital-at-infowryt-solutions-llp-4503943757",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 70,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502521162",
+   "company": "WSP in India",
+   "title": "Principal Consultant - Environment Advisory",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/principal-consultant-environment-advisory-at-wsp-in-india-4502521162",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 85,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4493431682",
+   "company": "WSP in India",
+   "title": "Principal Environmental Consultant",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/principal-environmental-consultant-at-wsp-in-india-4493431682",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 85,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503977798",
+   "company": "Alvarez & Marsal",
+   "title": "Associate Director, Energy - Global Capability Center",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/associate-director-energy-global-capability-center-at-alvarez-marsal-4503977798",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 82,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503971959",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Senior Sustainability Program Manager",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-sustainability-program-manager-at-hewlett-packard-enterprise-4503971959",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 80,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502059713",
+   "company": "Accenture in India",
+   "title": "Program & Project Mgmt Assoc Director",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/program-project-mgmt-assoc-director-at-accenture-in-india-4502059713",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502057880",
+   "company": "Aleph INDIA GROUP",
+   "title": "Director – Third-Party Inspection",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-%E2%80%93-third-party-inspection-at-aleph-india-group-4502057880",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4487562969",
+   "company": "Alvarez & Marsal",
+   "title": "Director",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-at-alvarez-marsal-4487562969",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4487513571",
+   "company": "Alvarez & Marsal",
+   "title": "Director",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-at-alvarez-marsal-4487513571",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503981819",
+   "company": "Atomic Capital",
+   "title": "Director of Growth",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-of-growth-at-atomic-capital-4503981819",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502071426",
+   "company": "Barclays",
+   "title": "Product Owner - VP",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/product-owner-vp-at-barclays-4502071426",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:baringa:5001033101",
@@ -158,7 +610,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4957337101",
@@ -174,7 +626,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5014029101",
@@ -190,7 +642,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5058529101",
@@ -206,7 +658,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4956350101",
@@ -222,7 +674,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4939661101",
@@ -238,7 +690,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5009721101",
@@ -254,7 +706,74 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4469446418",
+   "company": "CoinDCX",
+   "title": "VP - Public Policy & Government Affairs",
+   "location": "Delhi, Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/vp-public-policy-government-affairs-at-coindcx-4469446418",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502082700",
+   "company": "Fareportal",
+   "title": "Director of App Growth and Acquisition",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-of-app-growth-and-acquisition-at-fareportal-4502082700",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503989312",
+   "company": "Forest Stewardship Council",
+   "title": "Head of Commercial Solutions and Strategic Engagement (m-f-d)",
+   "location": "India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/head-of-commercial-solutions-and-strategic-engagement-m-f-d-at-forest-stewardship-council-4503989312",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503966753",
+   "company": "GMR Group",
+   "title": "Principal -",
+   "location": "Delhi, Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/principal-at-gmr-group-4503966753",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:inmobi:8179385",
@@ -271,7 +790,75 @@
    "score": 78,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502515268",
+   "company": "JioStar",
+   "title": "Senior Director - GTM & Revenue Growth, Commerce",
+   "location": "Greater Bengaluru Area",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/senior-director-gtm-revenue-growth-commerce-at-jiostar-4502515268",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503736776",
+   "company": "Marsh",
+   "title": "Director – Survey Administration",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-%E2%80%93-survey-administration-at-marsh-4503736776",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502096229",
+   "company": "MathCo",
+   "title": "Principal/Associate Principal - Solutioning (Pharma)",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/principal-associate-principal-solutioning-pharma-at-mathco-4502096229",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502505830",
+   "company": "Meta",
+   "title": "Product Management Director",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/product-management-director-at-meta-4502505830",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "lever:paytm:f6cf73fc-27e3-4a51-a25d-df54bbe47fab",
@@ -288,7 +875,271 @@
    "score": 78,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502510718",
+   "company": "PwC Acceleration Center India",
+   "title": "Oracle SCM - Director",
+   "location": "Bengaluru East, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/oracle-scm-director-at-pwc-acceleration-center-india-4502510718",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503962457",
+   "company": "Snapmint",
+   "title": "Growth Director (Strategic Enterprise Accounts)",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/growth-director-strategic-enterprise-accounts-at-snapmint-4503962457",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4476627613",
+   "company": "Takeda",
+   "title": "Associate Director, Evidence Generation Study Execution & Data Group Lead",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/associate-director-evidence-generation-study-execution-data-group-lead-at-takeda-4476627613",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4437884007",
+   "company": "Teneo",
+   "title": "Management Consulting, Director",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "consult",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/management-consulting-director-at-teneo-4437884007",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503943690",
+   "company": "The Glove",
+   "title": "Director / Associate Partner - Director / Associate Partner",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-associate-partner-director-associate-partner-at-the-glove-4503943690",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502913635",
+   "company": "Thomson Reuters",
+   "title": "Director, Supplier & Contract Management",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-supplier-contract-management-at-thomson-reuters-4502913635",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502082899",
+   "company": "WNS",
+   "title": "Senior Director",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/senior-director-at-wns-4502082899",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502514097",
+   "company": "WPP Media",
+   "title": "Associate Vice President, Client Services, India",
+   "location": "Gurgaon, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/associate-vice-president-client-services-india-at-wpp-media-4502514097",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4485810556",
+   "company": "WSP in India",
+   "title": "Head - Local Government, UK GCC",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/head-local-government-uk-gcc-at-wsp-in-india-4485810556",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4491648200",
+   "company": "Booking Holdings (NASDAQ: BKNG)",
+   "title": "Senior Manager - Fintech Operations & Service Strategy",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-fintech-operations-service-strategy-at-booking-holdings-nasdaq-bkng-4491648200",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4479814137",
+   "company": "Colliers",
+   "title": "Manager / Senior Manager | Advisory Services | Gurgaon",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-senior-manager-advisory-services-gurgaon-at-colliers-4479814137",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4485087999",
+   "company": "Databricks",
+   "title": "Senior Strategy & Execution Manager, India GTM",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-strategy-execution-manager-india-gtm-at-databricks-4485087999",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4493819096",
+   "company": "EY",
+   "title": "EYP-M&A Deals -Manager",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/eyp-m-a-deals-manager-at-ey-4493819096",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502070036",
+   "company": "Finovista",
+   "title": "AM / Manager – Partnerships & Strategy",
+   "location": "Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/am-manager-%E2%80%93-partnerships-strategy-at-finovista-4502070036",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503713099",
+   "company": "Genpact",
+   "title": "Lead Global Hire to Retire Transformation",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/lead-global-hire-to-retire-transformation-at-genpact-4503713099",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503490802",
+   "company": "Genpact",
+   "title": "Lead Insurance Transformation(P&C)",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/lead-insurance-transformation-p-c-at-genpact-4503490802",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8432989",
@@ -304,7 +1155,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8354828",
@@ -320,7 +1171,39 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502512148",
+   "company": "Indegene",
+   "title": "Manager - Corporate Strategy",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-corporate-strategy-at-indegene-4502512148",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502388987",
+   "company": "LSEG",
+   "title": "Senior Manager, Transformation",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-transformation-at-lseg-4502388987",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:90bd9dc0-07c0-4461-8d02-4a562eb87004",
@@ -336,7 +1219,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:ad655bf5-ca64-456f-a7b5-7ce88216b32f",
@@ -352,7 +1235,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:dea44a88-b138-4ef0-87b0-ed8440b0a331",
@@ -368,7 +1251,39 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502914799",
+   "company": "PlaySimple Games",
+   "title": "Manager - Strategy, M&A & Integration",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-strategy-m-a-integration-at-playsimple-games-4502914799",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502924340",
+   "company": "Rocket Learning",
+   "title": "Manager - State Partnerships",
+   "location": "New Delhi, Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-state-partnerships-at-rocket-learning-4502924340",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4960649101",
@@ -384,7 +1299,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5007150101",
@@ -400,7 +1315,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5007746101",
@@ -416,7 +1331,105 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4488007610",
+   "company": "Worley",
+   "title": "Lead Consultant - Gas Processing",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "consult",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/lead-consultant-gas-processing-at-worley-4488007610",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 73,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503737086",
+   "company": "ABB",
+   "title": "Global Strategic Pursuits Director",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/global-strategic-pursuits-director-at-abb-4503737086",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 71,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502051050",
+   "company": "Kroll",
+   "title": "Vice President, Economics",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/vice-president-economics-at-kroll-4502051050",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 71,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502074759",
+   "company": "Oracle",
+   "title": "Senior Principal Consultant",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "india",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/senior-principal-consultant-at-oracle-4502074759",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 70,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502066955",
+   "company": "Oracle",
+   "title": "Senior Principal Consultant",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "india",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/senior-principal-consultant-at-oracle-4502066955",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 70,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4495522294",
+   "company": "Baker Hughes",
+   "title": "Integrated Solutions Commercial Lead",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/integrated-solutions-commercial-lead-at-baker-hughes-4495522294",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 69,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:climate-impact-x:5079053101",
@@ -432,7 +1445,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8223012",
@@ -448,7 +1461,135 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502508748",
+   "company": "Innomotics",
+   "title": "Commercial Manager- Middle East",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/commercial-manager-middle-east-at-innomotics-4502508748",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 69,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502434923",
+   "company": "Cognizant",
+   "title": "DGM-Business Transformation",
+   "location": "Noida, Uttar Pradesh, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://in.linkedin.com/jobs/view/dgm-business-transformation-at-cognizant-4502434923",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502447585",
+   "company": "Cognizant",
+   "title": "GM-Business Transformation",
+   "location": "Bangalore Rural, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://in.linkedin.com/jobs/view/gm-business-transformation-at-cognizant-4502447585",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502001817",
+   "company": "EY",
+   "title": "Manager - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - New Delhi",
+   "location": "Delhi, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-business-consulting-pi-gov-cns-bc-transformation-delivery-new-delhi-at-ey-4502001817",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503941153",
+   "company": "KPMG India",
+   "title": "M&A Consulting | GTM Consulting - Senior Associate / Manager for Gurugram / Mumbai",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/m-a-consulting-gtm-consulting-senior-associate-manager-for-gurugram-mumbai-at-kpmg-india-4503941153",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502023176",
+   "company": "PwC Acceleration Center India",
+   "title": "Manager - Strategy Consulting – Corporate Deals Technology",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/manager-strategy-consulting-%E2%80%93-corporate-deals-technology-at-pwc-acceleration-center-india-4502023176",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502021193",
+   "company": "PwC Acceleration Center India",
+   "title": "Senior Manager - Strategy Consulting – Corporate Deals Technology",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-strategy-consulting-%E2%80%93-corporate-deals-technology-at-pwc-acceleration-center-india-4502021193",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502513738",
+   "company": "Satya Retail",
+   "title": "AGM / DGM - Strategy",
+   "location": "New Delhi, Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://in.linkedin.com/jobs/view/agm-dgm-strategy-at-satya-retail-4502513738",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 68,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4952903101",
@@ -464,7 +1605,7 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4963441101",
@@ -480,7 +1621,24 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4501926982",
+   "company": "Morningstar",
+   "title": "Director, ESG Data Operations",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/director-esg-data-operations-at-morningstar-4501926982",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 67,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:baringa:4778762101",
@@ -496,7 +1654,39 @@
    "curated": false,
    "score": 65,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4485822058",
+   "company": "SKF Group",
+   "title": "Sustainability Manager",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/sustainability-manager-at-skf-group-4485822058",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 65,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502524649",
+   "company": "Transvolt Mobility",
+   "title": "Business Development Lead – EV Fleet Mobility",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/business-development-lead-%E2%80%93-ev-fleet-mobility-at-transvolt-mobility-4502524649",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 65,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4431832009",
@@ -512,7 +1702,24 @@
    "curated": false,
    "score": 63,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4494936369",
+   "company": "Lonza",
+   "title": "Associate Director Global Value Assurance",
+   "location": "Hyderabad, Telangana, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/associate-director-global-value-assurance-at-lonza-4494936369",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 63,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "lever:paytm:dcb4b151-091f-4e1a-abbd-93b188b8eefa",
@@ -528,7 +1735,58 @@
    "curated": false,
    "score": 63,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503986287",
+   "company": "SBI Foundation",
+   "title": "Manager & Team Head",
+   "location": "Mumbai Metropolitan Region",
+   "region": "india",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/manager-team-head-at-sbi-foundation-4503986287",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 63,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503967463",
+   "company": "SBI Foundation",
+   "title": "Manager & Team Head - Environment & Sports",
+   "location": "Mumbai Metropolitan Region",
+   "region": "india",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/manager-team-head-environment-sports-at-sbi-foundation-4503967463",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 63,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503468890",
+   "company": "Arup",
+   "title": "Transmission & Distribution Lead",
+   "location": "Delhi, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/transmission-distribution-lead-at-arup-4503468890",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:baringa:4809722101",
@@ -544,7 +1802,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4892307101",
@@ -560,7 +1818,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5031183101",
@@ -576,7 +1834,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4999441101",
@@ -592,7 +1850,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4924538101",
@@ -608,7 +1866,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5040557101",
@@ -624,7 +1882,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4859009101",
@@ -640,7 +1898,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5043483101",
@@ -656,7 +1914,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5072600101",
@@ -672,7 +1930,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5027333101",
@@ -688,7 +1946,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5077982101",
@@ -704,7 +1962,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4932877101",
@@ -720,7 +1978,24 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502532082",
+   "company": "Burson",
+   "title": "National Technology Practice Lead (PR)",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/national-technology-practice-lead-pr-at-burson-4502532082",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "lever:cred:224c14b0-0317-4512-b380-60c8acb2d4c2",
@@ -737,7 +2012,55 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4498314629",
+   "company": "Etihad",
+   "title": "SM Alliances & Joint Ventures (Cargo)",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://ae.linkedin.com/jobs/view/sm-alliances-joint-ventures-cargo-at-etihad-4498314629",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502909864",
+   "company": "Golden Opportunities",
+   "title": "Senior Manager- Value creation - GO/JC/5231/2026",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-value-creation-go-jc-5231-2026-at-golden-opportunities-4502909864",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4487242989",
+   "company": "Hitachi Energy",
+   "title": "Strategy Project Manager",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/strategy-project-manager-at-hitachi-energy-4487242989",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8141436",
@@ -754,7 +2077,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
@@ -771,7 +2094,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:3a980a2a-6ae4-4738-b06d-9c6483526992",
@@ -788,7 +2111,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:88aadd70-f5cb-473b-830f-9c15c8ab00e8",
@@ -805,7 +2128,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:meesho:304e4b71-20d4-4dc1-ada3-42704198be95",
@@ -822,7 +2145,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:4c41d1d2-ed6b-4726-95b8-beb76999ee26",
@@ -839,7 +2162,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:e5145511-6cbd-4168-a5ad-24bc925487db",
@@ -856,7 +2179,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:a7a72070-3781-4d2d-be10-672a6e750542",
@@ -873,7 +2196,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:6693ab3d-ac11-4251-83fd-3ecf286a4ba8",
@@ -890,7 +2213,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:12c936fe-3718-42c4-b9d6-5c48a3b54e17",
@@ -907,7 +2230,173 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4501684600",
+   "company": "SUN PHARMA",
+   "title": "Lead - BD & Portfolio Management",
+   "location": "Mumbai Metropolitan Region",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/lead-bd-portfolio-management-at-sun-pharma-4501684600",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4487004310",
+   "company": "Teneo",
+   "title": "Management Consulting, Manager",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "consult",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/management-consulting-manager-at-teneo-4487004310",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503718885",
+   "company": "Uber",
+   "title": "Senior Manager, Rider Experience & Insights",
+   "location": "Gurugram, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-rider-experience-insights-at-uber-4503718885",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4493446062",
+   "company": "VOIS",
+   "title": "GM - Senior Business Ops & Exec Gov Lead",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/gm-senior-business-ops-exec-gov-lead-at-vois-4493446062",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503958087",
+   "company": "WorkIndia",
+   "title": "Category & Growth Lead",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/category-growth-lead-at-workindia-4503958087",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 61,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4487798950",
+   "company": "Worley",
+   "title": "Study Manager - Gas Processing",
+   "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/study-manager-gas-processing-at-worley-4487798950",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 58,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503731683",
+   "company": "Hitachi Energy",
+   "title": "Energy Consulting Experienced Professional",
+   "location": "Vadodara, Gujarat, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://in.linkedin.com/jobs/view/energy-consulting-experienced-professional-at-hitachi-energy-4503731683",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 57,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4473651090",
+   "company": "Amor Management Consultants - India’s Premiere Auto Talent Hiring Specialists",
+   "title": "Chief Executive Officer",
+   "location": "Greater Bengaluru Area",
+   "region": "blr",
+   "category": "consult",
+   "level": "above",
+   "url": "https://in.linkedin.com/jobs/view/chief-executive-officer-at-amor-management-consultants-india%E2%80%99s-premiere-auto-talent-hiring-specialists-4473651090",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 55,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502408319",
+   "company": "Lenovo",
+   "title": "Global Vertical Offering Lead, Industry Solutions",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/global-vertical-offering-lead-industry-solutions-at-lenovo-4502408319",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4503995735",
+   "company": "TALENTMATE",
+   "title": "Global Vertical Offering Lead",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://ae.linkedin.com/jobs/view/global-vertical-offering-lead-at-talentmate-4503995735",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 54,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "ashby:watershed:eed23f8f-25aa-4dcd-ada5-c1c0653d0a54",
@@ -924,7 +2413,55 @@
    "score": 54,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502518055",
+   "company": "ASPERA International LLP",
+   "title": "Senior Manager – M&A Origination & Transaction Development",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "india",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-%E2%80%93-m-a-origination-transaction-development-at-aspera-international-llp-4502518055",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 53,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4478865657",
+   "company": "Birlasoft",
+   "title": "Lead Consultant - Enterprise Apps",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "region": "india",
+   "category": "consult",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/lead-consultant-enterprise-apps-at-birlasoft-4478865657",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 53,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502435546",
+   "company": "Cipla",
+   "title": "Team Member - BD&L",
+   "location": "Mumbai, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "unknown",
+   "url": "https://in.linkedin.com/jobs/view/team-member-bd-l-at-cipla-4502435546",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 53,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4810242101",
@@ -940,7 +2477,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4999137101",
@@ -956,7 +2493,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4854872101",
@@ -972,7 +2509,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4896856101",
@@ -988,7 +2525,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4956569101",
@@ -1004,7 +2541,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5008908101",
@@ -1020,7 +2557,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5030770101",
@@ -1036,7 +2573,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4459143009",
@@ -1053,7 +2590,7 @@
    "score": 48,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8418619",
@@ -1070,7 +2607,24 @@
    "score": 48,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503483134",
+   "company": "Arup",
+   "title": "Transmission & Distribution Lead",
+   "location": "Mumbai Metropolitan Region",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/transmission-distribution-lead-at-arup-4503483134",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 46,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:baringa:5035162101",
@@ -1087,7 +2641,41 @@
    "score": 46,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4434705410",
+   "company": "Black & Veatch",
+   "title": "Specialist Manager - OT Solution Integrator",
+   "location": "Mumbai Metropolitan Region",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/specialist-manager-ot-solution-integrator-at-black-veatch-4434705410",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 46,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
+  },
+  {
+   "id": "linkedin:4502916590",
+   "company": "Golden Opportunities",
+   "title": "Financial Due Diligence - Senior Manager - GO/JC/5227/2026",
+   "location": "Pune Division, Maharashtra, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/financial-due-diligence-senior-manager-go-jc-5227-2026-at-golden-opportunities-4502916590",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 46,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:inmobi:8119130",
@@ -1103,7 +2691,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8472778",
@@ -1119,7 +2707,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:8ea991c7-69ba-4e18-9d8f-10165b7586e6",
@@ -1136,7 +2724,7 @@
    "score": 46,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "lever:paytm:5a4d9ea3-feea-405d-b36e-ae8def1a9e06",
@@ -1153,7 +2741,24 @@
    "score": 46,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4502943253",
+   "company": "SwitchON Foundation (Environment Conservation Society)",
+   "title": "Greenovation Accelerator Co-Lead",
+   "location": "Kolkata, West Bengal, India",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://in.linkedin.com/jobs/view/greenovation-accelerator-co-lead-at-switchon-foundation-environment-conservation-society-4502943253",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 46,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00",
+   "wide": true
   },
   {
    "id": "greenhouse:baringa:4872194101",
@@ -1169,7 +2774,23 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
+  },
+  {
+   "id": "linkedin:4503994165",
+   "company": "Saaki Argus and Averil Consulting",
+   "title": "Chief Financial Officer",
+   "location": "Chennai, Tamil Nadu, India",
+   "region": "india",
+   "category": "consult",
+   "level": "above",
+   "url": "https://in.linkedin.com/jobs/view/chief-financial-officer-at-saaki-argus-and-averil-consulting-4503994165",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 40,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5040076101",
@@ -1185,7 +2806,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5040202101",
@@ -1201,7 +2822,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:4983228101",
@@ -1217,7 +2838,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5073870101",
@@ -1233,7 +2854,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5011389101",
@@ -1249,7 +2870,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:baringa:5011431101",
@@ -1265,7 +2886,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4474295009",
@@ -1282,7 +2903,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4471795009",
@@ -1299,7 +2920,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4455441009",
@@ -1316,7 +2937,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "ashby:form-energy:4124375d-ffc0-403a-9b45-6e982234f2bf",
@@ -1333,7 +2954,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "ashby:form-energy:79a9ab03-79b2-4e3f-ba7c-47c59c0014a2",
@@ -1350,7 +2971,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8281290",
@@ -1367,7 +2988,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:7979960",
@@ -1384,7 +3005,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8222901",
@@ -1401,7 +3022,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "greenhouse:inmobi:8165373",
@@ -1418,7 +3039,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
    "id": "ashby:watershed:11a50142-6269-4075-a4eb-035cc18eb333",
@@ -1435,7 +3056,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T13:25:48+00:00"
+   "last_seen": "2026-12-18T14:09:20+00:00"
   }
  ]
 }

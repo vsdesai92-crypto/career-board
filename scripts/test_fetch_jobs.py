@@ -115,6 +115,42 @@ class T(unittest.TestCase):
         self.assertNotIn("wide", jobs["3"])
         self.assertGreater(jobs["3"]["score"], jobs["1"]["score"])
 
+    def test_linkedin(self):
+        items = [{"id": "41", "url": "https://in.linkedin.com/jobs/view/x-41?trk=a", "title": "Associate Director - Strategy", "location": "Gurugram, Haryana, India",
+                  "postedDate": "2026-12-18T00:00:00.000Z", "companyName": "Acme Power", "descriptionHtml": "<p>Lead strategy</p><ul><li>Energy</li></ul>"},
+                 {"id": "42", "url": "", "title": "No link"}]
+        raw = F.parse_linkedin(items)
+        self.assertEqual(len(raw), 1)
+        self.assertEqual(raw[0]["url"], "https://in.linkedin.com/jobs/view/x-41")
+        self.assertIn("Energy", raw[0]["desc"])
+        self.assertEqual(F.linkedin_kind("Teneo Advisory", "Director", {}), "consult")
+        self.assertEqual(F.linkedin_kind("Acme Power", "Head of Strategy", {}), "inhouse")
+        self.assertEqual(F.linkedin_kind("Baringa", "Director", {"baringa": "energy"}), "energy")
+        self.assertEqual(F.level_of("Asst. Manager/Manager - Operations"), "junior")
+
+    def test_linkedin_needs_token_and_runs_daily(self):
+        import os
+        cfg = {"linkedin": {"searches": [{"keywords": "x", "location": "India"}]}}
+        os.environ.pop("APIFY_TOKEN", None)
+        jobs, st, ran = F.run_linkedin(cfg, {}, [], NOW, [])
+        self.assertEqual((jobs, st[0]["status"]), ([], "skipped"))
+        os.environ["APIFY_TOKEN"] = "t"
+        try:
+            old = {"linkedin_ran_at": NOW.isoformat(), "sources": [{"name": "LinkedIn: x", "ats": "linkedin", "status": "ok", "count": 3}]}
+            jobs, st, ran = F.run_linkedin(cfg, old, [], NOW, [])   # ran under 20 hours ago: no new run, old status kept
+            self.assertEqual((jobs, st[0]["count"], ran), ([], 3, NOW.isoformat()))
+        finally:
+            os.environ.pop("APIFY_TOKEN", None)
+
+    def test_linkedin_roles_age_out(self):
+        old = [{"id": "linkedin:1", "company": "Acme", "title": "Head of Strategy", "source": "linkedin", "score": 80,
+                "first_seen": "2026-12-01T00:00:00+00:00", "last_seen": "2026-12-10T00:00:00+00:00"},
+               {"id": "linkedin:2", "company": "Acme", "title": "Director", "source": "linkedin", "score": 70,
+                "first_seen": "2026-10-01T00:00:00+00:00", "last_seen": "2026-10-01T00:00:00+00:00"}]
+        out = F.merge(old, [], {"Acme"}, NOW)
+        self.assertEqual([j["id"] for j in out], ["linkedin:1"])
+        self.assertNotIn("closed_on", out[0])
+
     def test_merge_keeps_first_seen_and_closes(self):
         old = [{"id": "g:a:1", "company": "A", "title": "t", "source": "greenhouse", "score": 50, "first_seen": "2026-12-01T00:00:00+00:00"},
                {"id": "g:b:1", "company": "B", "title": "t", "source": "greenhouse", "score": 50, "first_seen": "2026-12-01T00:00:00+00:00"},

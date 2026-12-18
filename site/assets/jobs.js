@@ -28,7 +28,7 @@ var R={ncr:/gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad/i,blr:/beng
   hub:/dubai|abu dhabi|\buae\b|united arab emirates|riyadh|jeddah|dammam|saudi|\bksa\b|doha|qatar|singapore|london|united kingdom|\buk\b/i,remote:/remote|anywhere|distributed|global|worldwide|work from home|wfh/i};
 function regionOf(l){l=l||'';if(R.ncr.test(l))return 'ncr';if(R.blr.test(l))return 'blr';if(R.india.test(l))return 'india';if(R.hub.test(l))return 'hub';if(R.remote.test(l))return 'remote';return l.trim()?'abroad':'unknown'}
 function levelOf(t){t=(t||'').replace(/cfo advisory|ceo office/ig,' ');if(/associate partner|expert partner|chief of staff/i.test(t))return 'target';
-  if(/assistant (program |project |product )?manager|associate manager|deputy manager|\bapm\b/i.test(t))return 'junior';
+  if(/(assistant|asst\.?) (program |project |product )?manager|associate manager|deputy manager|\bapm\b/i.test(t))return 'junior';
   if(/\bpartner\b|managing director|\bsvp\b|\bevp\b|senior vice president|executive vice president|chief (?!of staff)\w+ officer|\bceo\b|\bcfo\b|\bcoo\b/i.test(t))return 'above';
   if(/associate director|\bprincipal\b|\bdirector\b|vice president|\bvp\b|\bavp\b|head of|\bhead\b|general manager/i.test(t))return 'target';
   if(/senior manager|engagement manager|project leader|case team leader|\bmanager\b|\blead\b/i.test(t))return 'near';
@@ -150,6 +150,16 @@ $('mform').onsubmit=function(e){e.preventDefault();
   if(mEdit){manual=manual.map(function(x){return x.id===rec.id?rec:x});data.jobs=data.jobs.map(function(x){return x.id===rec.id?rec:x})}
   else{manual.unshift(rec);data.jobs.unshift(rec)}
   saveManual();dlg.close();f.mine=false;draw();if(window.Sync)Sync.changed('jobs')};
+// ---- a role sent by the "Send to tracker" bookmark: jobs.html#add=<json>
+function fromHash(){var m=location.hash.match(/^#add=(.+)$/);if(!m)return;var pre;try{pre=JSON.parse(decodeURIComponent(m[1]))}catch(e){return}
+  history.replaceState(null,'',location.pathname+location.search);if(!pre||typeof pre!=='object')return;
+  var S=function(v,n){return String(v==null?'':v).replace(/\s+/g,' ').trim().slice(0,n)},url=safeUrl(pre.url)?String(pre.url).slice(0,500):'',host='';try{host=new URL(url).hostname.replace(/^www\./,'')}catch(e){}
+  var o={company:S(pre.company,120),title:S(pre.title,200),location:S(pre.location,120),url:url,desc:String(pre.desc||'').slice(0,12000),note:host?'Sent from '+(/linkedin/.test(host)?'LinkedIn':host):''};
+  var n=o.company.toLowerCase(),fm=firms.find(function(x){return x.name.toLowerCase()===n||(x.short||'').toLowerCase()===n});
+  o.category=fm?fm.type:(/consult|advisory|advisors|partners\b/i.test(o.company)?'consult':'inhouse');
+  var dup=url&&data.jobs.find(function(j){return j.url===url});openDlg(null,o);if(dup)$('merr').textContent='Already in your tracker: '+dup.company+', '+dup.title+'. Cancel to keep just that one.'}
+window.addEventListener('hashchange',fromHash);
+
 // ---- used by jobsearch.js: add-form prefill and rows from boards you follow
 var live=[];
 window.Jobs={regionOf:regionOf,levelOf:levelOf,scoreOf:scoreOf,firms:function(){return firms},
@@ -162,7 +172,7 @@ if(window.Sync)Sync.mount(document.querySelector('.bar'));if(window.Theme)Theme.
 fetch('data/firms.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){firms=d.firms||[];
   firms.forEach(function(x){tierOf[x.name.toLowerCase()]=x.tier;if(x.short)tierOf[x.short.toLowerCase()]=x.tier});
   var dl=$('firmNames');firms.forEach(function(x){var o=el('option');o.value=x.name;dl.appendChild(o)});
-  manual.forEach(function(j){j.score=scoreOf(j)});firmPanel();rows()}).catch(function(){$('firms').textContent='Could not load data/firms.json.'});
+  manual.forEach(function(j){j.score=scoreOf(j)});firmPanel();rows();fromHash()}).catch(function(){$('firms').textContent='Could not load data/firms.json.';fromHash()});
 fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;data.jobs=manual.concat(data.jobs||[]).concat(live);
   $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
  .catch(function(e){data={jobs:manual.slice(),sources:[]};$('gen').textContent='Could not load data/jobs.json ('+e.message+'). If you opened the file directly, serve the folder (python3 -m http.server).';draw()});

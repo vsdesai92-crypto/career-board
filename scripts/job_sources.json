@@ -83,5 +83,57 @@
    "note": "India in-house strategy, corporate development and growth roles (not energy)"
   }
  ],
- "notes": "McKinsey, BCG, Bain, Kearney, Roland Berger, Arthur D. Little, L.E.K., Oliver Wyman and most large Indian groups (Tata, JSW, Aditya Birla, Reliance, Adani, ReNew, Mahindra) use their own careers sites or Workday, which have no feed this script can read. They are covered by the Target firms panel on the Jobs page and by curated-jobs.csv."
+ "notes": "McKinsey, BCG, Bain, Kearney, Roland Berger, Arthur D. Little, L.E.K., Oliver Wyman and most large Indian groups (Tata, JSW, Aditya Birla, Reliance, Adani, ReNew, Mahindra) use their own careers sites or Workday, which have no feed this script can read. They are covered by the Target firms panel on the Jobs page and by curated-jobs.csv.",
+ "linkedin": {
+  "_readme": "Runs once a day when the APIFY_TOKEN secret is set in GitHub (Settings > Secrets and variables > Actions). Each search is one run of the Apify actor below on LinkedIn's public job search (no LinkedIn login). datePosted r86400 = posted in the last 24 hours; limit = most results per search (Apify charges per result: 8 searches x 25 a day stays inside Apify's free monthly credit at this actor's price, about USD 0.40 per 1,000 jobs in Dec 2026). urlParam f_E 4,5,6 = Mid-Senior, Director and Executive levels. Results go through the same seniority, role and location rules as the other sources.",
+  "actor": "valig~linkedin-jobs-scraper",
+  "limit": 25,
+  "datePosted": "r86400",
+  "urlParam": {
+   "f_E": "4,5,6"
+  },
+  "titleExclude": [
+   "intern",
+   "analyst",
+   "trainee",
+   "junior",
+   "graduate",
+   "sales executive",
+   "executive assistant"
+  ],
+  "searches": [
+   {
+    "keywords": "associate director strategy",
+    "location": "Gurugram, Haryana, India"
+   },
+   {
+    "keywords": "associate director strategy",
+    "location": "Bengaluru, Karnataka, India"
+   },
+   {
+    "keywords": "head of strategy",
+    "location": "Gurugram, Haryana, India"
+   },
+   {
+    "keywords": "head of strategy",
+    "location": "Bengaluru, Karnataka, India"
+   },
+   {
+    "keywords": "principal consultant energy",
+    "location": "India"
+   },
+   {
+    "keywords": "corporate development director",
+    "location": "India"
+   },
+   {
+    "keywords": "energy transition strategy",
+    "location": "India"
+   },
+   {
+    "keywords": "strategy director energy",
+    "location": "United Arab Emirates"
+   }
+  ]
+ }
 }

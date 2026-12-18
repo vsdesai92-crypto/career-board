@@ -8,8 +8,11 @@ energy consultancies and in-house strategy / BD teams, merges them with the hand
 
     python3 scripts/fetch_jobs.py              # live refresh
     python3 scripts/fetch_jobs.py --no-network # rebuild from the curated list only (keeps old live jobs)
+
+LinkedIn: with APIFY_TOKEN set (a GitHub Actions secret), the searches under "linkedin" in
+job_sources.json run once a day through an Apify LinkedIn jobs scraper. Without it they are skipped.
 """
-import csv, html as _html, json, re, sys, urllib.request, urllib.parse, urllib.error
+import csv, html as _html, json, os, re, sys, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -22,6 +25,8 @@ JD_MAX = 7000
 UA = "career-board-job-feed/1.0 (personal job tracker)"
 KEEP_CLOSED_DAYS = 10
 WORKDAY_PAGES = 5          # 20 postings a page, per search term
+LINKEDIN_EVERY_HOURS = 20  # the feed runs twice a day; LinkedIn searches run once (they cost per result)
+LINKEDIN_KEEP_DAYS = 21    # LinkedIn has no "still open" check here: a role drops off this long after it was last found
 WORKDAY_DETAILS = 40       # descriptions fetched per Workday board (only for roles that pass the title filter)
 
 TYPES = ("consult", "energy", "inhouse")
@@ -40,7 +45,7 @@ NOT_STRATEGY = re.compile(r"engineer|developer|software|programmer|\bit\b|inform
                           r"sales executive|account executive|inside sales|customer success|customer service|technician|operator|driver|warehouse|"
                           r"plant|maintenance|electrical|mechanical|civil|safety|hse|drilling|geolog|process engineer|lab\b|laboratory|"
                           r"supply chain|sourcing|procurement|planner|scheduler|land\b|contracts|strategic finance|fp&a|payable|receivable|data advisor|"
-                          r"representative|\bsdr\b|\bbdr\b|account manager|sales manager|sales operations|campaign|content\b|traffic|affiliates|product manag|program management|programme management|analytics lead|billing|business partner|incident|architect|business analyst|operations lead", re.I)
+                          r"representative|\bsdr\b|\bbdr\b|account manager|sales manager|sales operations|campaign|content\b|traffic|affiliates|product manag|program management|programme management|analytics lead|billing|business partner|incident|architect|business analyst|operations lead|food & beverage|\bf&b\b|hospital|clinical|investment banking|survey|product owner", re.I)
 STRAT_WORDS = re.compile(r"strategy|strategist|strategic (planning|initiatives|partnerships|projects|growth)|corporate development|business development|\bbd\b|m&a|mergers|acquisitions|chief of staff|growth strategy|head of growth|transformation|"
                          r"commercial|new business|new energ|investment|portfolio|ventures?|partnerships?|market development|business planning|"
                          r"decarboni[sz]ation|energy transition|sustainability|value creation|consult|advisory", re.I)
@@ -62,7 +67,7 @@ def level_of(title):
     m = re.search(r"(\d{1,2})\s*(?:-|–|to)\s*(\d{1,2})\s*(?:\+\s*)?(?:yrs|years)", t, re.I)
     if m and int(m.group(2)) < 8:  # the title itself says the role is for fewer than 8 years
         return "junior"
-    if re.search(r"assistant (program |project |product )?manager|associate manager|deputy manager|\bapm\b", t, re.I):
+    if re.search(r"(assistant|asst\.?) (program |project |product )?manager|associate manager|deputy manager|\bapm\b", t, re.I):
         return "junior"
     if LVL_ABOVE.search(t):
         return "above"
@@ -120,9 +125,9 @@ def score(job, tier=""):
     return max(0, min(100, s))
 
 
-def http_json(url, timeout=25, body=None):
+def http_json(url, timeout=25, body=None, headers=None):
     data = json.dumps(body).encode("utf-8") if body is not None else None
-    headers = {"User-Agent": UA, "Accept": "application/json"}
+    headers = {"User-Agent": UA, "Accept": "application/json", **(headers or {})}
     if data is not None:
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers, method="POST" if data is not None else "GET")
@@ -258,6 +263,58 @@ def fetch_workday(b, now):
     return keep
 
 
+# ---- LinkedIn through Apify (valig/linkedin-jobs-scraper: public job search, no LinkedIn login)
+def parse_linkedin(items):
+    out = []
+    for j in items or []:
+        if not j.get("title") or not j.get("url"):
+            continue
+        desc = html_to_text(j.get("descriptionHtml") or "") or (j.get("description") or "")
+        out.append({"id": str(j.get("id") or j["url"]), "title": j["title"].strip(), "location": j.get("location") or "",
+                    "url": j["url"].split("?")[0], "posted": iso(j.get("postedDate")), "desc": desc,
+                    "company": (j.get("companyName") or "").strip(), "li_level": j.get("experienceLevel") or ""})
+    return out
+
+
+def linkedin_kind(company, title, firm_types):
+    t = firm_types.get(company.lower())
+    if t:
+        return t
+    if re.search(r"consult|advisory|advisors|partners\b|\bllp\b", company, re.I) or re.search(r"\bconsult", title, re.I):
+        return "consult"
+    return "inhouse"
+
+
+def fetch_linkedin(cfg, token, firm_types, tiers, now):
+    """Run each search through the Apify actor; returns (jobs, status rows)."""
+    actor = cfg.get("actor", "valig~linkedin-jobs-scraper")
+    limit = int(cfg.get("limit", 25))
+    jobs, status, seen = [], [], set()
+    for s in cfg.get("searches", []):
+        name = f"LinkedIn: {s['keywords']}, {s['location']}"
+        st = {"name": name, "ats": "linkedin", "status": "ok", "count": 0, "error": ""}
+        body = {"keywords": s["keywords"], "location": s["location"], "datePosted": cfg.get("datePosted", "r86400"), "limit": limit,
+                "titleExclude": cfg.get("titleExclude", []), "urlParam": [{"key": k, "value": v} for k, v in cfg.get("urlParam", {}).items()]}
+        url = f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items?timeout=240&maxItems={limit}"
+        try:
+            raw = parse_linkedin(http_json(url, timeout=300, body=body, headers={"Authorization": f"Bearer {token}"}))
+            for r in raw:
+                if r["id"] in seen:
+                    continue
+                seen.add(r["id"])
+                kind = linkedin_kind(r["company"], r["title"], firm_types)
+                for j in build([r], r["company"] or "Unknown", "linkedin", kind, tiers.get(r["company"].lower(), ""), now):
+                    j["id"] = f"linkedin:{r['id']}"
+                    jobs.append(j)
+                    st["count"] += 1
+        except urllib.error.HTTPError as e:
+            st.update(status="error", error=f"HTTP {e.code} from Apify (check the APIFY_TOKEN secret and your Apify credit)")
+        except Exception as e:
+            st.update(status="error", error=f"{type(e).__name__}: {e}"[:160])
+        status.append(st)
+    return jobs, status
+
+
 ATS = {
     "greenhouse": (lambda t: f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs?content=true", parse_greenhouse),
     "lever": (lambda t: f"https://api.lever.co/v0/postings/{t}?mode=json", parse_lever),
@@ -336,6 +393,12 @@ def merge(old_jobs, fresh, healthy_companies, now):
     for jid, j in old.items():
         if jid in seen or j.get("curated"):
             continue
+        if j.get("source") == "linkedin":
+            last = j.get("last_seen") or j.get("first_seen")
+            if last and now - datetime.fromisoformat(last) > timedelta(days=LINKEDIN_KEEP_DAYS):
+                continue
+            out[jid] = j
+            continue
         if j.get("company") in healthy_companies:  # that company's feed answered and the role is gone -> closed
             j.setdefault("closed_on", now.date().isoformat())
         closed = j.get("closed_on")
@@ -358,6 +421,33 @@ def firm_tiers():
             if n:
                 out[n.lower()] = f.get("tier", "")
     return out
+
+
+def firm_types():
+    """name (lower case) -> consult | energy | inhouse, from site/data/firms.json."""
+    try:
+        firms = json.loads((ROOT / "site" / "data" / "firms.json").read_text(encoding="utf-8")).get("firms", [])
+    except Exception:
+        return {}
+    return {n.lower(): f.get("type", "") for f in firms for n in (f.get("name"), f.get("short")) if n and f.get("type")}
+
+
+def run_linkedin(cfg, old, fresh, now, argv):
+    """LinkedIn searches, at most once every LINKEDIN_EVERY_HOURS. Returns (jobs, status rows, ran_at)."""
+    li = cfg.get("linkedin")
+    if not li or not li.get("searches"):
+        return [], [], old.get("linkedin_ran_at", "")
+    token = os.environ.get("APIFY_TOKEN", "").strip()
+    if not token:
+        return [], [{"name": "LinkedIn (Apify)", "ats": "linkedin", "status": "skipped", "count": 0,
+                     "error": "add an APIFY_TOKEN secret in GitHub to turn this on"}], old.get("linkedin_ran_at", "")
+    last = old.get("linkedin_ran_at")
+    if last and "--linkedin" not in argv and now - datetime.fromisoformat(last) < timedelta(hours=LINKEDIN_EVERY_HOURS):
+        return [], [s for s in old.get("sources", []) if s.get("ats") == "linkedin"], last
+    jobs, status = fetch_linkedin(li, token, firm_types(), firm_tiers(), now)
+    have = {(j["company"].lower(), j["title"].lower()) for j in fresh}
+    jobs = [j for j in jobs if (j["company"].lower(), j["title"].lower()) not in have]
+    return jobs, status, now.isoformat(timespec="seconds")
 
 
 def main(argv):
@@ -389,6 +479,11 @@ def main(argv):
     else:
         status = old.get("sources", [])
         fresh = [j for j in old.get("jobs", []) if not j.get("curated") and not j.get("closed_on")]
+    li_ran = old.get("linkedin_ran_at", "")
+    if not offline:
+        li_jobs, li_status, li_ran = run_linkedin(cfg, old, fresh, now, argv)
+        fresh += li_jobs
+        status += li_status
     fresh += load_shortlist(tiers)
     healthy = {st["name"] for st in status if st["status"] == "ok"} if not offline else set()
     jds = {}
@@ -406,7 +501,7 @@ def main(argv):
     all_jds = {k: v for k, v in {**old_jds, **jds}.items() if k in keep}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     JDS_OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "jds": all_jds}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "sources": status, "jobs": merged}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps({"generated_at": now.isoformat(timespec="seconds"), "linkedin_ran_at": li_ran, "sources": status, "jobs": merged}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     bad = [s for s in status if s["status"] == "error"]
     print(f"{len(merged)} roles written; {len(status) - len(bad)} feeds ok, {len(bad)} failed")
     for s in bad:

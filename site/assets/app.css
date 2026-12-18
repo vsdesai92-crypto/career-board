@@ -285,3 +285,5 @@ td.acts a{font-weight:500}
 .follow .tag button{min-height:26px;padding:0 .45rem;border:0;background:none;color:var(--mute)}
 .b-live{background:var(--acc-soft);color:var(--acc)}
 @media (max-width:640px){.sb-row>label,.sb-l{min-width:100%}.sb-row select,.sb-row input{max-width:none}.inrow{flex-wrap:wrap}.inrow button{width:100%}}
+.row-l{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+a.bmk{display:inline-flex;align-items:center;min-height:38px;padding:0 1rem;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;cursor:grab}

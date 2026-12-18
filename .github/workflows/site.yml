@@ -44,6 +44,9 @@ jobs:
           node scripts/test_js.js
       - name: Refresh the job feed
         if: github.event_name != 'push'
+        env:
+          # Optional. With this secret set, the LinkedIn searches in scripts/job_sources.json run once a day through Apify.
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python3 scripts/fetch_jobs.py
       - name: Commit the refreshed feed
         if: github.event_name != 'push'

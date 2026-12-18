@@ -196,3 +196,29 @@ $('mfill').onclick=function(){var u=$('mur').value.trim(),msg=$('mfmsg'),k=parse
   .catch(function(e){msg.className='st err';msg.textContent='Could not read that posting ('+e.message+'). It may have closed; fill it in by hand.'})
   .then(function(){$('mfill').disabled=false})};
 })();
+
+// ---------------------------------------------------------------- "Send to tracker" bookmarklet
+(function(){
+var $=function(id){return document.getElementById(id)};
+var target=location.href.split('#')[0].split('?')[0].replace(/[^\/]*$/,'')+'jobs.html';
+var src="(function(){var T="+JSON.stringify(target)+";"+
+"function q(s){var e=document.querySelector(s);return e?(e.innerText||e.textContent||'').trim():''}"+
+"var o={url:location.href.split('#')[0]},ld=null;"+
+"document.querySelectorAll('script[type=\"application/ld+json\"]').forEach(function(s){try{var d=JSON.parse(s.textContent);[].concat(d['@graph']||d).forEach(function(x){if(x&&/JobPosting/.test(x['@type']))ld=x})}catch(e){}});"+
+"if(ld){o.title=ld.title||'';var h=ld.hiringOrganization;o.company=(h&&(h.name||h))||'';var L=[].concat(ld.jobLocation||[])[0],a=L&&L.address;"+
+"o.location=a?[a.addressLocality,a.addressRegion,a.addressCountry&&(a.addressCountry.name||a.addressCountry)].filter(function(x){return typeof x==='string'&&x}).join(', '):'';"+
+"var t=document.createElement('div');t.innerHTML=ld.description||'';o.desc=t.innerText||t.textContent||''}"+
+"if(/(^|\\.)linkedin\\.com$/.test(location.hostname)){var id=(location.href.match(/currentJobId=(\\d+)/)||location.pathname.match(/\\/jobs\\/view\\/(?:[^\\/]*-)?(\\d+)/)||[])[1];if(id)o.url='https://www.linkedin.com/jobs/view/'+id+'/';"+
+"o.title=q('.job-details-jobs-unified-top-card__job-title')||q('.top-card-layout__title')||o.title||q('h1');"+
+"o.company=q('.job-details-jobs-unified-top-card__company-name')||q('.topcard__org-name-link')||o.company;"+
+"o.location=(q('.job-details-jobs-unified-top-card__primary-description-container')||q('.job-details-jobs-unified-top-card__tertiary-description-container')||q('.topcard__flavor--bullet')||o.location||'').split(/\\s+\u00b7\\s+|\\n/)[0].trim();"+
+"o.desc=q('#job-details')||q('.jobs-description__content')||q('.show-more-less-html__markup')||q('.description__text')||o.desc}"+
+"o.title=o.title||q('h1')||document.title;var sel=String(getSelection()||'').trim();if(sel.length>200)o.desc=sel;"+
+"o.desc=(o.desc||'').replace(/^About the job\\s*/i,'').replace(/\\n{3,}/g,'\\n\\n').trim().slice(0,8000);"+
+"if(!window.open(T+'#add='+encodeURIComponent(JSON.stringify(o)),'_blank'))location.href=T+'#add='+encodeURIComponent(JSON.stringify(o))})()";
+var link='javascript:'+encodeURIComponent(src);
+var a=$('bmk');a.href=link;a.onclick=function(e){e.preventDefault();$('bmkMsg').className='st';$('bmkMsg').textContent='Drag the button to your bookmarks bar; clicking it here does nothing.'};
+$('bmkCopy').onclick=function(){var done=function(){$('bmkMsg').className='st';$('bmkMsg').textContent='Copied. Paste it as the address (URL) of a new bookmark.'};
+  if(navigator.clipboard)navigator.clipboard.writeText(link).then(done,function(){prompt('Copy this code:',link)});else prompt('Copy this code:',link)};
+window.__bookmarkletSource=src;
+})();
