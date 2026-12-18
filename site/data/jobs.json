@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T14:09:20+00:00",
- "linkedin_ran_at": "2026-12-18T14:09:20+00:00",
+ "generated_at": "2026-12-18T16:48:01+00:00",
+ "linkedin_ran_at": "2026-12-18T16:48:01+00:00",
  "sources": [
   {
    "name": "Baringa",
    "ats": "greenhouse",
    "status": "ok",
-   "count": 42,
+   "count": 43,
    "error": ""
   },
   {
@@ -54,9 +54,9 @@
   {
    "name": "Paytm",
    "ats": "lever",
-   "status": "ok",
-   "count": 10,
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "name": "Meesho",
@@ -125,7 +125,7 @@
    "name": "LinkedIn: energy transition strategy, India",
    "ats": "linkedin",
    "status": "ok",
-   "count": 11,
+   "count": 9,
    "error": ""
   },
   {
@@ -151,7 +151,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4479068288",
@@ -167,7 +167,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4479504372",
@@ -183,24 +183,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
-  },
-  {
-   "id": "linkedin:4469721038",
-   "company": "Hyatt",
-   "title": "Food & Beverage Director – Strategy & Performance",
-   "location": "Gurgaon, Haryana, India",
-   "region": "ncr",
-   "category": "inhouse",
-   "level": "target",
-   "url": "https://in.linkedin.com/jobs/view/food-beverage-director-%E2%80%93-strategy-performance-at-hyatt-4469721038",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "source": "linkedin",
-   "curated": false,
-   "score": 78,
-   "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487704972",
@@ -216,7 +199,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503788324",
@@ -232,7 +215,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:paytm:405b278f-a8f4-4b73-91ad-465da86466db",
@@ -251,23 +234,6 @@
    "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
-   "id": "linkedin:4491611023",
-   "company": "People Konnect",
-   "title": "VP- Investment Banking",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "blr",
-   "category": "inhouse",
-   "level": "target",
-   "url": "https://in.linkedin.com/jobs/view/vp-investment-banking-at-people-konnect-4491611023",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "source": "linkedin",
-   "curated": false,
-   "score": 78,
-   "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
-  },
-  {
    "id": "linkedin:4485094964",
    "company": "SITA",
    "title": "Business Development Director",
@@ -281,7 +247,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502924252",
@@ -297,7 +263,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502930228",
@@ -313,7 +279,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5045409101",
@@ -329,7 +295,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5045425101",
@@ -345,7 +311,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4499087577",
@@ -361,24 +327,7 @@
    "curated": false,
    "score": 86,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
-  },
-  {
-   "id": "linkedin:4500627570",
-   "company": "Madison Pearl",
-   "title": "Head of Origination (Investment Banking) - Middle East",
-   "location": "Dubai, United Arab Emirates",
-   "region": "hub",
-   "category": "inhouse",
-   "level": "target",
-   "url": "https://ae.linkedin.com/jobs/view/head-of-origination-investment-banking-middle-east-at-madison-pearl-4500627570",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "source": "linkedin",
-   "curated": false,
-   "score": 71,
-   "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:rondo-energy:4718583006",
@@ -394,7 +343,7 @@
    "curated": false,
    "score": 86,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503941840",
@@ -410,24 +359,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
-  },
-  {
-   "id": "linkedin:4503943757",
-   "company": "InfoWryt Solutions LLP",
-   "title": "Unit Head-Hospital",
-   "location": "Bengaluru, Karnataka, India",
-   "region": "blr",
-   "category": "consult",
-   "level": "target",
-   "url": "https://in.linkedin.com/jobs/view/unit-head-hospital-at-infowryt-solutions-llp-4503943757",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "source": "linkedin",
-   "curated": false,
-   "score": 70,
-   "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502521162",
@@ -443,7 +375,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4493431682",
@@ -459,7 +391,7 @@
    "curated": false,
    "score": 85,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503977798",
@@ -474,9 +406,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 82,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503971959",
@@ -492,7 +424,7 @@
    "curated": false,
    "score": 80,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502059713",
@@ -507,9 +439,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502057880",
@@ -524,9 +456,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487562969",
@@ -541,9 +473,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487513571",
@@ -558,9 +490,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503981819",
@@ -575,9 +507,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502071426",
@@ -592,9 +524,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5001033101",
@@ -610,7 +542,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4957337101",
@@ -626,7 +558,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5014029101",
@@ -642,7 +574,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5058529101",
@@ -658,7 +590,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4956350101",
@@ -674,7 +606,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4939661101",
@@ -690,7 +622,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5009721101",
@@ -706,7 +638,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4469446418",
@@ -721,9 +653,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502082700",
@@ -738,9 +670,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503989312",
@@ -756,7 +688,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503966753",
@@ -771,9 +703,26 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
+  },
+  {
+   "id": "linkedin:4469721038",
+   "company": "Hyatt",
+   "title": "Food & Beverage Director – Strategy & Performance",
+   "location": "Gurgaon, Haryana, India",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/food-beverage-director-%E2%80%93-strategy-performance-at-hyatt-4469721038",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "wide": true,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8179385",
@@ -790,7 +739,7 @@
    "score": 78,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502515268",
@@ -805,9 +754,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503736776",
@@ -822,9 +771,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502096229",
@@ -839,9 +788,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502505830",
@@ -856,9 +805,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:paytm:f6cf73fc-27e3-4a51-a25d-df54bbe47fab",
@@ -878,6 +827,23 @@
    "last_seen": "2026-12-18T14:09:20+00:00"
   },
   {
+   "id": "linkedin:4491611023",
+   "company": "People Konnect",
+   "title": "VP- Investment Banking",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/vp-investment-banking-at-people-konnect-4491611023",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 78,
+   "wide": true,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T16:48:01+00:00"
+  },
+  {
    "id": "linkedin:4502510718",
    "company": "PwC Acceleration Center India",
    "title": "Oracle SCM - Director",
@@ -890,9 +856,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503962457",
@@ -907,9 +873,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4476627613",
@@ -924,9 +890,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4437884007",
@@ -942,7 +908,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503943690",
@@ -957,9 +923,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502913635",
@@ -974,9 +940,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502082899",
@@ -991,9 +957,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502514097",
@@ -1008,9 +974,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4485810556",
@@ -1025,9 +991,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 78,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4491648200",
@@ -1043,7 +1009,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4479814137",
@@ -1059,7 +1025,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4485087999",
@@ -1075,7 +1041,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4493819096",
@@ -1091,7 +1057,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502070036",
@@ -1107,7 +1073,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503713099",
@@ -1123,7 +1089,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503490802",
@@ -1139,7 +1105,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8432989",
@@ -1155,7 +1121,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8354828",
@@ -1171,7 +1137,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502512148",
@@ -1187,7 +1153,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502388987",
@@ -1203,7 +1169,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:90bd9dc0-07c0-4461-8d02-4a562eb87004",
@@ -1219,7 +1185,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:ad655bf5-ca64-456f-a7b5-7ce88216b32f",
@@ -1235,7 +1201,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:dea44a88-b138-4ef0-87b0-ed8440b0a331",
@@ -1251,7 +1217,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502914799",
@@ -1267,7 +1233,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502924340",
@@ -1283,7 +1249,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4960649101",
@@ -1299,7 +1265,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5007150101",
@@ -1315,7 +1281,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5007746101",
@@ -1331,7 +1297,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4488007610",
@@ -1347,7 +1313,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503737086",
@@ -1362,9 +1328,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 71,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502051050",
@@ -1379,9 +1345,43 @@
    "source": "linkedin",
    "curated": false,
    "score": 71,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
+  },
+  {
+   "id": "linkedin:4500627570",
+   "company": "Madison Pearl",
+   "title": "Head of Origination (Investment Banking) - Middle East",
+   "location": "Dubai, United Arab Emirates",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://ae.linkedin.com/jobs/view/head-of-origination-investment-banking-middle-east-at-madison-pearl-4500627570",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 71,
+   "wide": true,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T16:48:01+00:00"
+  },
+  {
+   "id": "linkedin:4503943757",
+   "company": "InfoWryt Solutions LLP",
+   "title": "Unit Head-Hospital",
+   "location": "Bengaluru, Karnataka, India",
+   "region": "blr",
+   "category": "consult",
+   "level": "target",
+   "url": "https://in.linkedin.com/jobs/view/unit-head-hospital-at-infowryt-solutions-llp-4503943757",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "source": "linkedin",
+   "curated": false,
+   "score": 70,
+   "wide": true,
+   "first_seen": "2026-12-18T14:09:20+00:00",
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502074759",
@@ -1397,7 +1397,7 @@
    "curated": false,
    "score": 70,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502066955",
@@ -1413,7 +1413,7 @@
    "curated": false,
    "score": 70,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4495522294",
@@ -1429,7 +1429,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:climate-impact-x:5079053101",
@@ -1445,7 +1445,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8223012",
@@ -1461,7 +1461,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502508748",
@@ -1477,7 +1477,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502434923",
@@ -1493,7 +1493,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502447585",
@@ -1509,7 +1509,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502001817",
@@ -1525,7 +1525,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503941153",
@@ -1541,7 +1541,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502023176",
@@ -1557,7 +1557,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502021193",
@@ -1573,7 +1573,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502513738",
@@ -1589,7 +1589,7 @@
    "curated": false,
    "score": 68,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4952903101",
@@ -1605,7 +1605,7 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4963441101",
@@ -1621,7 +1621,7 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4501926982",
@@ -1636,9 +1636,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 67,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4778762101",
@@ -1654,7 +1654,7 @@
    "curated": false,
    "score": 65,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4485822058",
@@ -1670,7 +1670,7 @@
    "curated": false,
    "score": 65,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502524649",
@@ -1686,7 +1686,7 @@
    "curated": false,
    "score": 65,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4431832009",
@@ -1702,7 +1702,7 @@
    "curated": false,
    "score": 63,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4494936369",
@@ -1717,9 +1717,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 63,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:paytm:dcb4b151-091f-4e1a-abbd-93b188b8eefa",
@@ -1750,9 +1750,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 63,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503967463",
@@ -1767,9 +1767,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 63,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503468890",
@@ -1784,9 +1784,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 61,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4809722101",
@@ -1802,7 +1802,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4892307101",
@@ -1818,7 +1818,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5031183101",
@@ -1834,7 +1834,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4999441101",
@@ -1850,7 +1850,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4924538101",
@@ -1866,7 +1866,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5040557101",
@@ -1882,7 +1882,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4859009101",
@@ -1898,7 +1898,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5043483101",
@@ -1914,7 +1914,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5072600101",
@@ -1930,7 +1930,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5027333101",
@@ -1946,7 +1946,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5077982101",
@@ -1962,7 +1962,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4932877101",
@@ -1978,7 +1978,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502532082",
@@ -1993,9 +1993,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 61,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:cred:224c14b0-0317-4512-b380-60c8acb2d4c2",
@@ -2012,7 +2012,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4498314629",
@@ -2028,7 +2028,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502909864",
@@ -2044,7 +2044,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487242989",
@@ -2060,7 +2060,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8141436",
@@ -2077,7 +2077,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
@@ -2094,7 +2094,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:3a980a2a-6ae4-4738-b06d-9c6483526992",
@@ -2111,7 +2111,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:88aadd70-f5cb-473b-830f-9c15c8ab00e8",
@@ -2128,7 +2128,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:meesho:304e4b71-20d4-4dc1-ada3-42704198be95",
@@ -2145,7 +2145,7 @@
    "score": 61,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:paytm:4c41d1d2-ed6b-4726-95b8-beb76999ee26",
@@ -2246,7 +2246,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487004310",
@@ -2262,7 +2262,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503718885",
@@ -2277,9 +2277,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 61,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4493446062",
@@ -2294,9 +2294,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 61,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503958087",
@@ -2311,9 +2311,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 61,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4487798950",
@@ -2328,9 +2328,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 58,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503731683",
@@ -2346,7 +2346,7 @@
    "curated": false,
    "score": 57,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4473651090",
@@ -2362,7 +2362,7 @@
    "curated": false,
    "score": 55,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502408319",
@@ -2377,9 +2377,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 54,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503995735",
@@ -2394,9 +2394,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 54,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "ashby:watershed:eed23f8f-25aa-4dcd-ada5-c1c0653d0a54",
@@ -2413,7 +2413,7 @@
    "score": 54,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502518055",
@@ -2429,7 +2429,7 @@
    "curated": false,
    "score": 53,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4478865657",
@@ -2445,7 +2445,7 @@
    "curated": false,
    "score": 53,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502435546",
@@ -2461,7 +2461,7 @@
    "curated": false,
    "score": 53,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4810242101",
@@ -2477,7 +2477,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4999137101",
@@ -2493,7 +2493,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4854872101",
@@ -2509,7 +2509,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4896856101",
@@ -2525,7 +2525,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4956569101",
@@ -2541,7 +2541,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5008908101",
@@ -2557,7 +2557,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5030770101",
@@ -2573,7 +2573,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4459143009",
@@ -2590,7 +2590,7 @@
    "score": 48,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8418619",
@@ -2607,7 +2607,7 @@
    "score": 48,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503483134",
@@ -2622,9 +2622,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 46,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5035162101",
@@ -2641,7 +2641,7 @@
    "score": 46,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4434705410",
@@ -2656,9 +2656,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 46,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4502916590",
@@ -2673,9 +2673,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 46,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8119130",
@@ -2691,7 +2691,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8472778",
@@ -2707,7 +2707,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "lever:paytm:8ea991c7-69ba-4e18-9d8f-10165b7586e6",
@@ -2756,9 +2756,9 @@
    "source": "linkedin",
    "curated": false,
    "score": 46,
+   "wide": true,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00",
-   "wide": true
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4872194101",
@@ -2774,7 +2774,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "linkedin:4503994165",
@@ -2790,7 +2790,7 @@
    "curated": false,
    "score": 40,
    "first_seen": "2026-12-18T14:09:20+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5040076101",
@@ -2806,7 +2806,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5040202101",
@@ -2822,7 +2822,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:4983228101",
@@ -2838,7 +2838,23 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
+  },
+  {
+   "id": "greenhouse:baringa:5084630101",
+   "company": "Baringa",
+   "title": "Senior Consultant / Manager – Risk Advisory & Digital Assets ",
+   "location": "Sofia, Bulgaria",
+   "region": "abroad",
+   "category": "energy",
+   "level": "near",
+   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5084630101",
+   "posted": "2026-12-18T10:12:41-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 38,
+   "first_seen": "2026-12-18T16:48:01+00:00",
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5073870101",
@@ -2854,7 +2870,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5011389101",
@@ -2870,7 +2886,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:baringa:5011431101",
@@ -2886,7 +2902,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4474295009",
@@ -2903,7 +2919,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4471795009",
@@ -2920,7 +2936,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4455441009",
@@ -2937,7 +2953,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "ashby:form-energy:4124375d-ffc0-403a-9b45-6e982234f2bf",
@@ -2954,7 +2970,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "ashby:form-energy:79a9ab03-79b2-4e3f-ba7c-47c59c0014a2",
@@ -2971,7 +2987,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8281290",
@@ -2988,7 +3004,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:7979960",
@@ -3005,7 +3021,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8222901",
@@ -3022,7 +3038,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "greenhouse:inmobi:8165373",
@@ -3039,7 +3055,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   },
   {
    "id": "ashby:watershed:11a50142-6269-4075-a4eb-035cc18eb333",
@@ -3056,7 +3072,7 @@
    "score": 31,
    "wide": true,
    "first_seen": "2026-12-18T13:25:48+00:00",
-   "last_seen": "2026-12-18T14:09:20+00:00"
+   "last_seen": "2026-12-18T16:48:01+00:00"
   }
  ]
 }
