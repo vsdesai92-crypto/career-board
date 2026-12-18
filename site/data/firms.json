@@ -1,42 +1,254 @@
 {
  "_readme": "Target firms shown on the Jobs page. type: consult (strategy consulting), energy (energy / climate / sustainability consultancy), inhouse (corporate strategy or BD). tier: dream (top choice, +10 fit score) or target. careers: the firm's own careers page, only where known; every firm also gets a Google and a LinkedIn search link. Edit freely; the page reloads it on every visit.",
  "firms": [
-  {"name": "McKinsey & Company", "type": "consult", "tier": "dream", "careers": "https://www.mckinsey.com/careers/search-jobs", "note": "Energy & Materials, Sustainability practices"},
-  {"name": "Boston Consulting Group", "short": "BCG", "type": "consult", "tier": "dream", "careers": "https://careers.bcg.com/", "note": "Climate & Sustainability, Energy, Industrial Goods"},
-  {"name": "Bain & Company", "short": "Bain", "type": "consult", "tier": "dream", "careers": "https://www.bain.com/careers/", "note": "Energy & Natural Resources, Utilities & Renewables"},
-  {"name": "Kearney", "type": "consult", "tier": "dream", "careers": "https://www.kearney.com/careers", "note": "Energy, Metals & Mining, Industrials"},
-  {"name": "Arthur D. Little", "type": "consult", "tier": "dream", "note": "Energy & Utilities; strong in the Gulf"},
-  {"name": "Roland Berger", "type": "consult", "tier": "target", "note": "Energy & Utilities, Industrials"},
-  {"name": "L.E.K. Consulting", "short": "L.E.K.", "type": "consult", "tier": "target", "note": "Energy & Environment, Industrials"},
-  {"name": "Oliver Wyman", "type": "consult", "tier": "target", "note": "Energy, Industrial Products"},
-  {"name": "Redseer Strategy Consultants", "short": "Redseer", "type": "consult", "tier": "target", "note": "India growth strategy; energy and climate practice"},
-  {"name": "Praxis Global Alliance", "short": "Praxis", "type": "consult", "tier": "target", "note": "India mid-market strategy, PE advisory"},
-  {"name": "Dalberg Advisors", "short": "Dalberg", "type": "consult", "tier": "target", "note": "Development and impact strategy; climate and energy access"},
-  {"name": "Wood Mackenzie", "type": "energy", "tier": "target", "note": "Energy research and consulting"},
-  {"name": "ERM", "type": "energy", "tier": "target", "note": "Sustainability consulting, energy transition"},
-  {"name": "Rystad Energy", "type": "energy", "tier": "target", "note": "Energy research and advisory"},
-  {"name": "ICF", "type": "energy", "tier": "target", "careers": "https://www.icf.com/careers", "note": "Energy, climate and public-sector advisory"},
-  {"name": "DNV", "type": "energy", "tier": "target", "careers": "https://www.dnv.com/careers/", "note": "Energy Systems advisory"},
-  {"name": "Guidehouse", "type": "energy", "tier": "target", "note": "Energy, sustainability and infrastructure"},
-  {"name": "Sia Partners", "type": "energy", "tier": "target", "note": "Energy and climate analytics consulting"},
-  {"name": "Intellecap", "type": "energy", "tier": "target", "note": "Impact advisory; climate and blended finance (India)"},
-  {"name": "Tata Power", "type": "inhouse", "tier": "target", "note": "Renewables, distribution, new energy"},
-  {"name": "Tata Steel", "type": "inhouse", "tier": "target", "note": "Strategy, decarbonisation, new materials"},
-  {"name": "JSW Group", "short": "JSW", "type": "inhouse", "tier": "target", "note": "JSW Steel, JSW Energy, JSW Neo Energy"},
-  {"name": "Aditya Birla Group", "short": "Aditya Birla", "type": "inhouse", "tier": "target", "note": "Group strategy; Hindalco, Grasim, Ultratech"},
-  {"name": "Reliance Industries", "short": "Reliance", "type": "inhouse", "tier": "target", "note": "New Energy (solar, batteries, hydrogen)"},
-  {"name": "Adani Green Energy", "short": "Adani", "type": "inhouse", "tier": "target", "note": "Renewables and green hydrogen"},
-  {"name": "ReNew", "type": "inhouse", "tier": "target", "note": "Renewables, green hydrogen; Gurugram HQ"},
-  {"name": "Avaada", "type": "inhouse", "tier": "target", "note": "Renewables and green molecules"},
-  {"name": "Mahindra Group", "short": "Mahindra", "type": "inhouse", "tier": "target", "note": "Group strategy, Mahindra Susten"},
-  {"name": "Shell", "type": "inhouse", "tier": "target", "note": "Strategy and new energies (India and abroad)"},
-  {"name": "bp", "type": "inhouse", "tier": "target", "note": "Strategy, low-carbon businesses"},
-  {"name": "TotalEnergies", "type": "inhouse", "tier": "target", "note": "Strategy, renewables (AGEL partnership in India)"},
-  {"name": "Hitachi Energy", "type": "inhouse", "tier": "target", "note": "Strategy and BD"},
-  {"name": "Siemens Energy", "type": "inhouse", "tier": "target", "note": "Strategy and BD"},
-  {"name": "Schneider Electric", "type": "inhouse", "tier": "target", "note": "Strategy, sustainability business"},
-  {"name": "Masdar", "type": "inhouse", "tier": "target", "abroad": true, "note": "Abu Dhabi; renewables and green hydrogen"},
-  {"name": "ACWA Power", "type": "inhouse", "tier": "target", "abroad": true, "note": "Riyadh; power, water, green hydrogen"},
-  {"name": "ADNOC", "type": "inhouse", "tier": "target", "abroad": true, "note": "Abu Dhabi; strategy and low-carbon"}
+  {
+   "name": "McKinsey & Company",
+   "type": "consult",
+   "tier": "dream",
+   "careers": "https://www.mckinsey.com/careers/search-jobs",
+   "note": "Energy & Materials, Sustainability practices"
+  },
+  {
+   "name": "Boston Consulting Group",
+   "short": "BCG",
+   "type": "consult",
+   "tier": "dream",
+   "careers": "https://careers.bcg.com/",
+   "note": "Climate & Sustainability, Energy, Industrial Goods"
+  },
+  {
+   "name": "Bain & Company",
+   "short": "Bain",
+   "type": "consult",
+   "tier": "dream",
+   "careers": "https://www.bain.com/careers/",
+   "note": "Energy & Natural Resources, Utilities & Renewables"
+  },
+  {
+   "name": "Kearney",
+   "type": "consult",
+   "tier": "dream",
+   "careers": "https://www.kearney.com/careers",
+   "note": "Energy, Metals & Mining, Industrials"
+  },
+  {
+   "name": "Arthur D. Little",
+   "type": "consult",
+   "tier": "dream",
+   "note": "Energy & Utilities; strong in the Gulf"
+  },
+  {
+   "name": "Roland Berger",
+   "type": "consult",
+   "tier": "target",
+   "note": "Energy & Utilities, Industrials"
+  },
+  {
+   "name": "L.E.K. Consulting",
+   "short": "L.E.K.",
+   "type": "consult",
+   "tier": "target",
+   "note": "Energy & Environment, Industrials"
+  },
+  {
+   "name": "Oliver Wyman",
+   "type": "consult",
+   "tier": "target",
+   "note": "Energy, Industrial Products"
+  },
+  {
+   "name": "Redseer Strategy Consultants",
+   "short": "Redseer",
+   "type": "consult",
+   "tier": "target",
+   "note": "India growth strategy; energy and climate practice"
+  },
+  {
+   "name": "Praxis Global Alliance",
+   "short": "Praxis",
+   "type": "consult",
+   "tier": "target",
+   "note": "India mid-market strategy, PE advisory"
+  },
+  {
+   "name": "Dalberg Advisors",
+   "short": "Dalberg",
+   "type": "consult",
+   "tier": "target",
+   "note": "Development and impact strategy; climate and energy access"
+  },
+  {
+   "name": "Baringa",
+   "type": "energy",
+   "tier": "target",
+   "careers": "https://job-boards.greenhouse.io/baringa",
+   "note": "Energy & resources consulting (London, Europe, Australia); in the live feed"
+  },
+  {
+   "name": "Wood Mackenzie",
+   "type": "energy",
+   "tier": "target",
+   "note": "Energy research and consulting"
+  },
+  {
+   "name": "ERM",
+   "type": "energy",
+   "tier": "target",
+   "note": "Sustainability consulting, energy transition"
+  },
+  {
+   "name": "Rystad Energy",
+   "type": "energy",
+   "tier": "target",
+   "note": "Energy research and advisory"
+  },
+  {
+   "name": "ICF",
+   "type": "energy",
+   "tier": "target",
+   "careers": "https://www.icf.com/careers",
+   "note": "Energy, climate and public-sector advisory"
+  },
+  {
+   "name": "DNV",
+   "type": "energy",
+   "tier": "target",
+   "careers": "https://www.dnv.com/careers/",
+   "note": "Energy Systems advisory"
+  },
+  {
+   "name": "Guidehouse",
+   "type": "energy",
+   "tier": "target",
+   "note": "Energy, sustainability and infrastructure"
+  },
+  {
+   "name": "Sia Partners",
+   "type": "energy",
+   "tier": "target",
+   "note": "Energy and climate analytics consulting"
+  },
+  {
+   "name": "Intellecap",
+   "type": "energy",
+   "tier": "target",
+   "note": "Impact advisory; climate and blended finance (India)"
+  },
+  {
+   "name": "Tata Power",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Renewables, distribution, new energy"
+  },
+  {
+   "name": "Tata Steel",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy, decarbonisation, new materials"
+  },
+  {
+   "name": "JSW Group",
+   "short": "JSW",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "JSW Steel, JSW Energy, JSW Neo Energy"
+  },
+  {
+   "name": "Aditya Birla Group",
+   "short": "Aditya Birla",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Group strategy; Hindalco, Grasim, Ultratech"
+  },
+  {
+   "name": "Reliance Industries",
+   "short": "Reliance",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "New Energy (solar, batteries, hydrogen)"
+  },
+  {
+   "name": "Adani Green Energy",
+   "short": "Adani",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Renewables and green hydrogen"
+  },
+  {
+   "name": "ReNew",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Renewables, green hydrogen; Gurugram HQ"
+  },
+  {
+   "name": "Avaada",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Renewables and green molecules"
+  },
+  {
+   "name": "Mahindra Group",
+   "short": "Mahindra",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Group strategy, Mahindra Susten"
+  },
+  {
+   "name": "Shell",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy and new energies (India and abroad)"
+  },
+  {
+   "name": "bp",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy, low-carbon businesses"
+  },
+  {
+   "name": "TotalEnergies",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy, renewables (AGEL partnership in India)"
+  },
+  {
+   "name": "Hitachi Energy",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy and BD"
+  },
+  {
+   "name": "Siemens Energy",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy and BD"
+  },
+  {
+   "name": "Schneider Electric",
+   "type": "inhouse",
+   "tier": "target",
+   "note": "Strategy, sustainability business"
+  },
+  {
+   "name": "Masdar",
+   "type": "inhouse",
+   "tier": "target",
+   "abroad": true,
+   "note": "Abu Dhabi; renewables and green hydrogen"
+  },
+  {
+   "name": "ACWA Power",
+   "type": "inhouse",
+   "tier": "target",
+   "abroad": true,
+   "note": "Riyadh; power, water, green hydrogen"
+  },
+  {
+   "name": "ADNOC",
+   "type": "inhouse",
+   "tier": "target",
+   "abroad": true,
+   "note": "Abu Dhabi; strategy and low-carbon"
+  }
  ]
 }

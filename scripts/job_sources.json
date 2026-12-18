@@ -1,20 +1,55 @@
 {
- "_readme": "Boards the twice-daily refresh reads. type: consult | energy | inhouse (decides which titles are kept and the category on the page). tier: dream adds 10 to the fit score (if left out, the tier from site/data/firms.json is used). Workday: copy host, tenant and site from the careers URL https://<host>/<site> (tenant is usually the first part of the host); search is the list of search terms sent to Workday. Greenhouse / Lever / Ashby: token is the slug in boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>. Every entry marked verified:false was written from memory and has not been tested; the page lists failures under 'Feed sources and status'. Fix or delete those lines.",
+ "_readme": "Boards the twice-daily refresh reads. type: consult | energy | inhouse (decides which titles are kept and the category on the page). tier: dream adds 10 to the fit score (if left out, the tier from site/data/firms.json is used). Workday: copy host, tenant and site from the careers URL https://<host>/<site> (tenant is usually the first part of the host); search is the list of search terms sent to Workday. Greenhouse / Lever / Ashby: token is the slug in boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>. Entries marked verified:true answered with real postings when they were added (Dec 2026). Boards move: the Jobs page lists any that fail under 'Feed sources and status'. Workday career sites (Shell, bp, ICF, ERM, Wood Mackenzie...) are behind a Cloudflare security check that turns away automated readers, so they are not in this list; check them from the Target firms panel. To find a firm's board, open one of its job links: boards.greenhouse.io/<token>, jobs.lever.co/<token> or jobs.ashbyhq.com/<token>.",
  "boards": [
-  {"company": "Shell", "ats": "workday", "host": "shell.wd3.myworkdayjobs.com", "tenant": "shell", "site": "ShellCareers", "type": "inhouse", "search": ["strategy", "business development", "new energies"], "verified": false},
-  {"company": "bp", "ats": "workday", "host": "bp.wd3.myworkdayjobs.com", "tenant": "bp", "site": "bpCareers", "type": "inhouse", "search": ["strategy", "business development"], "verified": false},
-  {"company": "Hitachi Energy", "ats": "workday", "host": "hitachi.wd1.myworkdayjobs.com", "tenant": "hitachi", "site": "hitachi", "type": "inhouse", "search": ["Hitachi Energy strategy", "Hitachi Energy business development"], "verified": false},
-  {"company": "Oliver Wyman", "ats": "workday", "host": "mmc.wd1.myworkdayjobs.com", "tenant": "mmc", "site": "MMC", "type": "consult", "search": ["Oliver Wyman principal", "Oliver Wyman engagement manager", "Oliver Wyman energy"], "verified": false},
-  {"company": "ICF", "ats": "workday", "host": "icf.wd5.myworkdayjobs.com", "tenant": "icf", "site": "ICFExternal_Career_Site", "type": "energy", "search": ["energy", "climate", "strategy"], "verified": false},
-  {"company": "Guidehouse", "ats": "workday", "host": "guidehouse.wd1.myworkdayjobs.com", "tenant": "guidehouse", "site": "External", "type": "energy", "search": ["energy", "sustainability"], "verified": false},
-  {"company": "ERM", "ats": "workday", "host": "erm.wd3.myworkdayjobs.com", "tenant": "erm", "site": "ERM_Careers", "type": "energy", "search": ["principal", "director", "partner"], "verified": false},
-  {"company": "Wood Mackenzie", "ats": "workday", "host": "woodmac.wd3.myworkdayjobs.com", "tenant": "woodmac", "site": "woodmac", "type": "energy", "search": ["consulting", "director", "principal"], "verified": false},
-  {"company": "Schneider Electric", "ats": "workday", "host": "schneiderelectric.wd3.myworkdayjobs.com", "tenant": "schneiderelectric", "site": "Careers", "type": "inhouse", "search": ["strategy", "business development"], "verified": false},
-  {"company": "Dalberg Advisors", "ats": "greenhouse", "token": "dalberg", "type": "consult", "verified": false},
-  {"company": "Sia Partners", "ats": "greenhouse", "token": "siapartners", "type": "energy", "verified": false},
-  {"company": "Redseer Strategy Consultants", "ats": "lever", "token": "redseer", "type": "consult", "verified": false},
-  {"company": "Octopus Energy", "ats": "ashby", "token": "octopusenergy", "type": "inhouse", "verified": false},
-  {"company": "Form Energy", "ats": "greenhouse", "token": "formenergy", "type": "inhouse", "verified": false}
+  {
+   "company": "Baringa",
+   "ats": "greenhouse",
+   "token": "baringa",
+   "type": "energy",
+   "verified": true
+  },
+  {
+   "company": "Climate Impact X",
+   "ats": "greenhouse",
+   "token": "climateimpactx",
+   "type": "inhouse",
+   "verified": true
+  },
+  {
+   "company": "Rondo Energy",
+   "ats": "greenhouse",
+   "token": "rondoenergy",
+   "type": "inhouse",
+   "verified": true
+  },
+  {
+   "company": "Watershed",
+   "ats": "ashby",
+   "token": "watershed",
+   "type": "inhouse",
+   "verified": true
+  },
+  {
+   "company": "Sylvera",
+   "ats": "ashby",
+   "token": "sylvera",
+   "type": "inhouse",
+   "verified": true
+  },
+  {
+   "company": "Fervo Energy",
+   "ats": "greenhouse",
+   "token": "fervoenergy",
+   "type": "inhouse",
+   "verified": true
+  },
+  {
+   "company": "Form Energy",
+   "ats": "ashby",
+   "token": "formenergy",
+   "type": "inhouse",
+   "verified": true
+  }
  ],
- "notes": "McKinsey, BCG, Bain, Kearney, Roland Berger, Arthur D. Little, L.E.K. and most large Indian groups (Tata, JSW, Aditya Birla, Reliance, Adani, ReNew, Mahindra) use their own careers sites or systems with no public feed. They are covered by the Target firms panel on the Jobs page and by curated-jobs.csv."
+ "notes": "McKinsey, BCG, Bain, Kearney, Roland Berger, Arthur D. Little, L.E.K., Oliver Wyman and most large Indian groups (Tata, JSW, Aditya Birla, Reliance, Adani, ReNew, Mahindra) use their own careers sites or Workday, which have no feed this script can read. They are covered by the Target firms panel on the Jobs page and by curated-jobs.csv."
 }

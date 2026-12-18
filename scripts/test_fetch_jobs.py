@@ -55,6 +55,10 @@ class T(unittest.TestCase):
         self.assertGreater(best, mk("Engagement Manager, Energy", "Gurugram"))
         self.assertGreater(best, mk("Associate Director, Energy Transition", "Houston, TX"))
         self.assertGreater(mk("Principal, Energy", "Dubai"), mk("Principal, Energy", "Chicago"))
+        self.assertGreater(mk("Director, Energy Networks", "London", "energy"), mk("Director, Financial Services", "London", "energy"))
+        for t in ["Billing Team Manager", "Finance Business Partner", "Major Incident and Change Lead", "Strategic Capacity Planner", "Business Development Representative"]:
+            self.assertIsNone(F.classify(t, "energy"), t)
+        self.assertEqual(F.level_of("Finance Transformation & AI Consultant - CFO Advisory"), "junior")
         self.assertLessEqual(best, 100)
 
     def test_workday(self):

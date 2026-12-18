@@ -30,7 +30,7 @@ TYPES = ("consult", "energy", "inhouse")
 LVL_TARGET = re.compile(r"associate director|associate partner|\bprincipal\b|\bdirector\b|vice president|\bvp\b|\bavp\b|head of|\bhead\b|general manager|chief of staff|expert partner", re.I)
 LVL_ABOVE = re.compile(r"\bpartner\b|managing director|\bsvp\b|\bevp\b|senior vice president|executive vice president|chief (?!of staff)\w+ officer|\bceo\b|\bcfo\b|\bcoo\b|\bcso\b", re.I)
 LVL_NEAR = re.compile(r"senior manager|engagement manager|project leader|case team leader|\bmanager\b|\blead\b", re.I)
-LVL_JUNIOR = re.compile(r"\bintern(ship)?\b|\bgraduate\b|\btrainee\b|\bapprentice\b|\bjunior\b|\banalyst\b|\bassociate\b|\bconsultant\b|\bexecutive\b|\bcoordinator\b|\bspecialist\b|\bassistant\b|\bfellow\b", re.I)
+LVL_JUNIOR = re.compile(r"\brepresentative\b|\bintern(ship)?\b|\bgraduate\b|\btrainee\b|\bapprentice\b|\bjunior\b|\banalyst\b|\bassociate\b|\bconsultant\b|\bexecutive\b|\bcoordinator\b|\bspecialist\b|\bassistant\b|\bfellow\b", re.I)
 
 # ---- function. Roles at consulting firms that are not client-facing strategy work, and anything technical.
 NOT_STRATEGY = re.compile(r"engineer|developer|software|programmer|\bit\b|information technology|cyber|security|devops|data scientist|machine learning|"
@@ -38,8 +38,10 @@ NOT_STRATEGY = re.compile(r"engineer|developer|software|programmer|\bit\b|inform
                           r"legal|counsel|paralegal|compliance officer|marketing|communications|brand|designer|graphic|visual|editor|writer|"
                           r"administrative|receptionist|facilities|office manager|executive assistant|knowledge|librarian|"
                           r"sales executive|account executive|inside sales|customer success|customer service|technician|operator|driver|warehouse|"
-                          r"plant|maintenance|electrical|mechanical|civil|safety|hse|drilling|geolog|process engineer|lab\b|laboratory", re.I)
-STRAT_WORDS = re.compile(r"strateg|corporate development|business development|\bbd\b|m&a|mergers|acquisitions|chief of staff|growth|transformation|"
+                          r"plant|maintenance|electrical|mechanical|civil|safety|hse|drilling|geolog|process engineer|lab\b|laboratory|"
+                          r"supply chain|sourcing|procurement|planner|scheduler|land\b|contracts|strategic finance|fp&a|payable|receivable|data advisor|"
+                          r"representative|\bsdr\b|\bbdr\b|account manager|sales manager|sales operations|billing|business partner|incident|architect|business analyst|operations lead", re.I)
+STRAT_WORDS = re.compile(r"strategy|strategist|strategic (planning|initiatives|partnerships|projects|growth)|corporate development|business development|\bbd\b|m&a|mergers|acquisitions|chief of staff|growth|transformation|"
                          r"commercial|new business|new energ|investment|portfolio|ventures?|partnerships?|market development|business planning|"
                          r"decarboni[sz]ation|energy transition|sustainability|value creation|consult|advisory", re.I)
 SECTOR = re.compile(r"energy|power|utilit|oil|gas\b|lng|renewable|solar|wind|hydrogen|climate|sustainab|decarboni|net[ -]zero|carbon|esg|"
@@ -54,7 +56,7 @@ REMOTE_WORDS = re.compile(r"remote|anywhere|distributed|global|worldwide|work fr
 
 def level_of(title):
     """target | near | above | junior | unknown."""
-    t = title or ""
+    t = re.sub(r"cfo advisory|ceo office", " ", title or "", flags=re.I)
     if re.search(r"associate partner|expert partner|chief of staff", t, re.I):
         return "target"
     if LVL_ABOVE.search(t):
@@ -106,7 +108,7 @@ def score(job, tier=""):
     s += {"ncr": 25, "blr": 25, "india": 10, "hub": 18, "remote": 6, "abroad": -5, "unknown": 0}.get(job["region"], 0)
     if SECTOR.search(job["title"]):
         s += 12
-    elif job["category"] in ("energy", "inhouse"):
+    elif job["category"] == "inhouse":  # in-house boards are energy / climate companies; consultancies must say the sector
         s += 8
     if tier == "dream":
         s += 10

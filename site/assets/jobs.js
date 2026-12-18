@@ -27,14 +27,14 @@ function daysAgo(s){if(!s)return 9999;var d=new Date(s);return isNaN(d)?9999:(Da
 var R={ncr:/gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad/i,blr:/bengaluru|bangalore/i,india:/india|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|chandigarh|vadodara/i,
   hub:/dubai|abu dhabi|\buae\b|united arab emirates|riyadh|jeddah|dammam|saudi|\bksa\b|doha|qatar|singapore|london|united kingdom|\buk\b/i,remote:/remote|anywhere|distributed|global|worldwide|work from home|wfh/i};
 function regionOf(l){l=l||'';if(R.ncr.test(l))return 'ncr';if(R.blr.test(l))return 'blr';if(R.india.test(l))return 'india';if(R.hub.test(l))return 'hub';if(R.remote.test(l))return 'remote';return l.trim()?'abroad':'unknown'}
-function levelOf(t){t=t||'';if(/associate partner|expert partner|chief of staff/i.test(t))return 'target';
+function levelOf(t){t=(t||'').replace(/cfo advisory|ceo office/ig,' ');if(/associate partner|expert partner|chief of staff/i.test(t))return 'target';
   if(/\bpartner\b|managing director|\bsvp\b|\bevp\b|senior vice president|executive vice president|chief (?!of staff)\w+ officer|\bceo\b|\bcfo\b|\bcoo\b/i.test(t))return 'above';
   if(/associate director|\bprincipal\b|\bdirector\b|vice president|\bvp\b|\bavp\b|head of|\bhead\b|general manager/i.test(t))return 'target';
   if(/senior manager|engagement manager|project leader|case team leader|\bmanager\b|\blead\b/i.test(t))return 'near';
   if(/\bintern(ship)?\b|\bgraduate\b|\btrainee\b|\bjunior\b|\banalyst\b|\bassociate\b|\bconsultant\b|\bexecutive\b|\bspecialist\b/i.test(t))return 'junior';return 'unknown'}
 var SECTOR=/energy|power|utilit|oil|gas\b|lng|renewable|solar|wind|hydrogen|climate|sustainab|decarboni|net[ -]zero|carbon|esg|metal|mining|steel|alumin|chemical|industrial|manufactur|infrastructure|cleantech|transition|battery|storage|mobility|\bev\b|natural resources/i;
 function scoreOf(j){var s=35+(({target:25,near:8,above:-5})[j.level]||0)+(({ncr:25,blr:25,india:10,hub:18,remote:6,abroad:-5})[j.region]||0);
-  if(SECTOR.test(j.title))s+=12;else if(j.category==='energy'||j.category==='inhouse')s+=8;if(tierOf[(j.company||'').toLowerCase()]==='dream')s+=10;return Math.max(0,Math.min(100,s))}
+  if(SECTOR.test(j.title))s+=12;else if(j.category==='inhouse')s+=8;if(tierOf[(j.company||'').toLowerCase()]==='dream')s+=10;return Math.max(0,Math.min(100,s))}
 
 // ---- target firms panel
 function peopleAt(name,short){var p=[];try{p=JSON.parse(localStorage.getItem(PKEY))||[]}catch(e){}
