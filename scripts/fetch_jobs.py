@@ -40,8 +40,8 @@ NOT_STRATEGY = re.compile(r"engineer|developer|software|programmer|\bit\b|inform
                           r"sales executive|account executive|inside sales|customer success|customer service|technician|operator|driver|warehouse|"
                           r"plant|maintenance|electrical|mechanical|civil|safety|hse|drilling|geolog|process engineer|lab\b|laboratory|"
                           r"supply chain|sourcing|procurement|planner|scheduler|land\b|contracts|strategic finance|fp&a|payable|receivable|data advisor|"
-                          r"representative|\bsdr\b|\bbdr\b|account manager|sales manager|sales operations|billing|business partner|incident|architect|business analyst|operations lead", re.I)
-STRAT_WORDS = re.compile(r"strategy|strategist|strategic (planning|initiatives|partnerships|projects|growth)|corporate development|business development|\bbd\b|m&a|mergers|acquisitions|chief of staff|growth|transformation|"
+                          r"representative|\bsdr\b|\bbdr\b|account manager|sales manager|sales operations|campaign|content\b|traffic|affiliates|product manag|program management|programme management|analytics lead|billing|business partner|incident|architect|business analyst|operations lead", re.I)
+STRAT_WORDS = re.compile(r"strategy|strategist|strategic (planning|initiatives|partnerships|projects|growth)|corporate development|business development|\bbd\b|m&a|mergers|acquisitions|chief of staff|growth strategy|head of growth|transformation|"
                          r"commercial|new business|new energ|investment|portfolio|ventures?|partnerships?|market development|business planning|"
                          r"decarboni[sz]ation|energy transition|sustainability|value creation|consult|advisory", re.I)
 SECTOR = re.compile(r"energy|power|utilit|oil|gas\b|lng|renewable|solar|wind|hydrogen|climate|sustainab|decarboni|net[ -]zero|carbon|esg|"
@@ -59,6 +59,11 @@ def level_of(title):
     t = re.sub(r"cfo advisory|ceo office", " ", title or "", flags=re.I)
     if re.search(r"associate partner|expert partner|chief of staff", t, re.I):
         return "target"
+    m = re.search(r"(\d{1,2})\s*(?:-|–|to)\s*(\d{1,2})\s*(?:\+\s*)?(?:yrs|years)", t, re.I)
+    if m and int(m.group(2)) < 8:  # the title itself says the role is for fewer than 8 years
+        return "junior"
+    if re.search(r"assistant (program |project |product )?manager|associate manager|deputy manager|\bapm\b", t, re.I):
+        return "junior"
     if LVL_ABOVE.search(t):
         return "above"
     if LVL_TARGET.search(t):

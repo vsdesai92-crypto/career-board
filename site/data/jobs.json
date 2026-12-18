@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T12:47:29+00:00",
+ "generated_at": "2026-12-18T13:07:59+00:00",
  "sources": [
   {
    "name": "Baringa",
    "ats": "greenhouse",
    "status": "ok",
-   "count": 42,
+   "count": 41,
    "error": ""
   },
   {
@@ -49,9 +49,53 @@
    "status": "ok",
    "count": 0,
    "error": ""
+  },
+  {
+   "name": "Paytm",
+   "ats": "lever",
+   "status": "ok",
+   "count": 2,
+   "error": ""
+  },
+  {
+   "name": "Meesho",
+   "ats": "lever",
+   "status": "ok",
+   "count": 3,
+   "error": ""
+  },
+  {
+   "name": "InMobi",
+   "ats": "greenhouse",
+   "status": "ok",
+   "count": 5,
+   "error": ""
+  },
+  {
+   "name": "CRED",
+   "ats": "lever",
+   "status": "ok",
+   "count": 0,
+   "error": ""
   }
  ],
  "jobs": [
+  {
+   "id": "lever:paytm:405b278f-a8f4-4b73-91ad-465da86466db",
+   "company": "Paytm",
+   "title": "General Manager - Corporate Development - (VC Experienced)",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://jobs.lever.co/paytm/405b278f-a8f4-4b73-91ad-465da86466db",
+   "posted": "2026-11-10T11:01:49+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 93,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
   {
    "id": "greenhouse:baringa:5045409101",
    "company": "Baringa",
@@ -65,8 +109,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 90,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5045425101",
@@ -81,8 +125,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 90,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:rondo-energy:4718583006",
@@ -97,8 +141,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 86,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5001033101",
@@ -113,8 +157,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4957337101",
@@ -129,8 +173,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5014029101",
@@ -145,8 +189,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5058529101",
@@ -161,8 +205,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4956350101",
@@ -177,8 +221,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4939661101",
@@ -193,8 +237,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5009721101",
@@ -209,8 +253,88 @@
    "source": "greenhouse",
    "curated": false,
    "score": 78,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8432989",
+   "company": "InMobi",
+   "title": "Lead – Audience Strategy & Planning (Programmatic)",
+   "location": "Bangalore",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8432989",
+   "posted": "2026-12-01T06:03:18-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8354828",
+   "company": "InMobi",
+   "title": "Senior Manager – Strategy & Operations, Accelerate & Alliances ",
+   "location": "Bangalore",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8354828",
+   "posted": "2026-12-15T01:24:53-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "lever:meesho:90bd9dc0-07c0-4461-8d02-4a562eb87004",
+   "company": "Meesho",
+   "title": "Manager Partnership",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/90bd9dc0-07c0-4461-8d02-4a562eb87004",
+   "posted": "2026-10-01T06:13:44+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "lever:meesho:ad655bf5-ca64-456f-a7b5-7ce88216b32f",
+   "company": "Meesho",
+   "title": "Manager- M&A",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/ad655bf5-ca64-456f-a7b5-7ce88216b32f",
+   "posted": "2026-12-01T06:39:37+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "lever:meesho:dea44a88-b138-4ef0-87b0-ed8440b0a331",
+   "company": "Meesho",
+   "title": "Senior Business Development Manager (SBDM)",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/dea44a88-b138-4ef0-87b0-ed8440b0a331",
+   "posted": "2026-05-12T05:32:16+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 76,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4960649101",
@@ -225,8 +349,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 73,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5007150101",
@@ -241,8 +365,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 73,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5007746101",
@@ -257,8 +381,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 73,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:climate-impact-x:5079053101",
@@ -273,8 +397,24 @@
    "source": "greenhouse",
    "curated": false,
    "score": 69,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8223012",
+   "company": "InMobi",
+   "title": "Senior Publisher Partnerships Manager – Enterprise Non-Gaming",
+   "location": "London",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8223012",
+   "posted": "2026-12-01T01:29:27-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 69,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4952903101",
@@ -289,8 +429,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 67,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4963441101",
@@ -305,8 +445,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 67,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4778762101",
@@ -321,8 +461,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 65,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4431832009",
@@ -337,8 +477,24 @@
    "source": "greenhouse",
    "curated": false,
    "score": 63,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "lever:paytm:dcb4b151-091f-4e1a-abbd-93b188b8eefa",
+   "company": "Paytm",
+   "title": "Head of Commercial/ Sales, Paytm Europe",
+   "location": "Luxembourg",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://jobs.lever.co/paytm/dcb4b151-091f-4e1a-abbd-93b188b8eefa",
+   "posted": "2026-07-13T08:39:36+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 63,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4809722101",
@@ -353,8 +509,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4892307101",
@@ -369,8 +525,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5031183101",
@@ -385,8 +541,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4999441101",
@@ -401,8 +557,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4924538101",
@@ -417,8 +573,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5040557101",
@@ -433,8 +589,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4859009101",
@@ -449,8 +605,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5043483101",
@@ -465,8 +621,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5072600101",
@@ -481,8 +637,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5027333101",
@@ -497,8 +653,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5077982101",
@@ -513,8 +669,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4932877101",
@@ -529,8 +685,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 61,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4810242101",
@@ -545,8 +701,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4999137101",
@@ -561,8 +717,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4854872101",
@@ -577,8 +733,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4896856101",
@@ -593,8 +749,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4956569101",
@@ -609,8 +765,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5008908101",
@@ -625,8 +781,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5030770101",
@@ -641,24 +797,40 @@
    "source": "greenhouse",
    "curated": false,
    "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
-   "id": "greenhouse:baringa:4963638101",
-   "company": "Baringa",
-   "title": "Senior Manager, Program Management Lead - Organization, Performance & Change: Energy & Resources",
-   "location": "Texas, USA",
+   "id": "greenhouse:inmobi:8119130",
+   "company": "InMobi",
+   "title": "Senior Business Development Manager - Gaming Partnerships - Vietnam",
+   "location": "Vietnam",
    "region": "abroad",
-   "category": "energy",
+   "category": "inhouse",
    "level": "near",
-   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/4963638101",
-   "posted": "2026-12-10T14:35:04-05:00",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8119130",
+   "posted": "2026-12-01T01:29:27-05:00",
    "source": "greenhouse",
    "curated": false,
-   "score": 50,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "score": 46,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8472778",
+   "company": "InMobi",
+   "title": "Senior Demand Partnership Manager - Tokyo, Japan ",
+   "location": "Tokyo, Japan",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8472778",
+   "posted": "2026-12-10T06:09:19-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 46,
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4872194101",
@@ -673,8 +845,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 42,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5040076101",
@@ -689,8 +861,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5040202101",
@@ -705,8 +877,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:4983228101",
@@ -721,8 +893,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5073870101",
@@ -737,8 +909,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5011389101",
@@ -753,8 +925,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   },
   {
    "id": "greenhouse:baringa:5011431101",
@@ -769,8 +941,8 @@
    "source": "greenhouse",
    "curated": false,
    "score": 38,
-   "first_seen": "2026-12-18T12:47:15+00:00",
-   "last_seen": "2026-12-18T12:47:29+00:00"
+   "first_seen": "2026-12-18T13:07:59+00:00",
+   "last_seen": "2026-12-18T13:07:59+00:00"
   }
  ]
 }

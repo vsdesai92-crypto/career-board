@@ -59,6 +59,13 @@ class T(unittest.TestCase):
         for t in ["Billing Team Manager", "Finance Business Partner", "Major Incident and Change Lead", "Strategic Capacity Planner", "Business Development Representative"]:
             self.assertIsNone(F.classify(t, "energy"), t)
         self.assertEqual(F.level_of("Finance Transformation & AI Consultant - CFO Advisory"), "junior")
+        self.assertEqual(F.level_of("Assistant Program Manager - Growth"), "junior")
+        self.assertEqual(F.level_of("Growth Management - UPI I Exp- 4- 6 Years"), "junior")
+        self.assertNotEqual(F.level_of("Growth Management - Growth PML | Experience : 5 -12 yrs"), "junior")
+        for t in ["PPSL - Growth Manager - EMI", "Campaign Management- Traffic Management- Growth", "Product Management - UPI Growth"]:
+            self.assertIsNone(F.classify(t, "inhouse"), t)
+        self.assertEqual(F.classify("Head of Growth Strategy", "inhouse"), "inhouse")
+        self.assertEqual(F.level_of("General Manager - Corporate Development"), "target")
         self.assertLessEqual(best, 100)
 
     def test_workday(self):

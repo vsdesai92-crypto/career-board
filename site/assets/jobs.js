@@ -28,6 +28,7 @@ var R={ncr:/gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad/i,blr:/beng
   hub:/dubai|abu dhabi|\buae\b|united arab emirates|riyadh|jeddah|dammam|saudi|\bksa\b|doha|qatar|singapore|london|united kingdom|\buk\b/i,remote:/remote|anywhere|distributed|global|worldwide|work from home|wfh/i};
 function regionOf(l){l=l||'';if(R.ncr.test(l))return 'ncr';if(R.blr.test(l))return 'blr';if(R.india.test(l))return 'india';if(R.hub.test(l))return 'hub';if(R.remote.test(l))return 'remote';return l.trim()?'abroad':'unknown'}
 function levelOf(t){t=(t||'').replace(/cfo advisory|ceo office/ig,' ');if(/associate partner|expert partner|chief of staff/i.test(t))return 'target';
+  if(/assistant (program |project |product )?manager|associate manager|deputy manager|\bapm\b/i.test(t))return 'junior';
   if(/\bpartner\b|managing director|\bsvp\b|\bevp\b|senior vice president|executive vice president|chief (?!of staff)\w+ officer|\bceo\b|\bcfo\b|\bcoo\b/i.test(t))return 'above';
   if(/associate director|\bprincipal\b|\bdirector\b|vice president|\bvp\b|\bavp\b|head of|\bhead\b|general manager/i.test(t))return 'target';
   if(/senior manager|engagement manager|project leader|case team leader|\bmanager\b|\blead\b/i.test(t))return 'near';
@@ -72,7 +73,8 @@ function links(){
     var g=el('div','linkgroup');g.appendChild(el('h4','',gr[0]));var w=el('div','links');
     places.forEach(function(p){var a=ext(el('a','','LinkedIn, '+p[0]));a.href='https://www.linkedin.com/jobs/search/?keywords='+q+'&location='+encodeURIComponent(p[1])+'&f_TPR=r604800&sortBy=DD';a.setAttribute('aria-label',gr[0]+' on LinkedIn, '+p[0]+' (opens in a new tab)');w.appendChild(a)});
     [['iimjobs','https://www.google.com/search?q=site%3Aiimjobs.com+'+qp+'&tbs=qdr:w'],
-     ['Naukri','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs?experience=10'],
+     ['Naukri, Delhi NCR','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs-in-delhi-ncr?experience=10'],
+     ['Naukri, Bengaluru','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs-in-bengaluru?experience=10'],
      ['Bayt (Gulf)','https://www.google.com/search?q=site%3Abayt.com+'+qp+'&tbs=qdr:w'],
      ['Google Jobs','https://www.google.com/search?q='+qp+'+jobs&ibp=htl;jobs']].forEach(function(l){var a=ext(el('a','',l[0]));a.href=l[1];a.setAttribute('aria-label',gr[0]+' on '+l[0]+' (opens in a new tab)');w.appendChild(a)});
     g.appendChild(w);box.appendChild(g)});

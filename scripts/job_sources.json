@@ -49,6 +49,38 @@
    "token": "formenergy",
    "type": "inhouse",
    "verified": true
+  },
+  {
+   "company": "Paytm",
+   "ats": "lever",
+   "token": "paytm",
+   "type": "inhouse",
+   "verified": true,
+   "note": "India in-house strategy, corporate development and growth roles (not energy)"
+  },
+  {
+   "company": "Meesho",
+   "ats": "lever",
+   "token": "meesho",
+   "type": "inhouse",
+   "verified": true,
+   "note": "India in-house strategy, corporate development and growth roles (not energy)"
+  },
+  {
+   "company": "InMobi",
+   "ats": "greenhouse",
+   "token": "inmobi",
+   "type": "inhouse",
+   "verified": true,
+   "note": "India in-house strategy, corporate development and growth roles (not energy)"
+  },
+  {
+   "company": "CRED",
+   "ats": "lever",
+   "token": "cred",
+   "type": "inhouse",
+   "verified": true,
+   "note": "India in-house strategy, corporate development and growth roles (not energy)"
   }
  ],
  "notes": "McKinsey, BCG, Bain, Kearney, Roland Berger, Arthur D. Little, L.E.K., Oliver Wyman and most large Indian groups (Tata, JSW, Aditya Birla, Reliance, Adani, ReNew, Mahindra) use their own careers sites or Workday, which have no feed this script can read. They are covered by the Target firms panel on the Jobs page and by curated-jobs.csv."
