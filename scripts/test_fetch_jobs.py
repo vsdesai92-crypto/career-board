@@ -38,6 +38,8 @@ class T(unittest.TestCase):
         self.assertEqual(r("New Delhi"), "ncr")
         self.assertEqual(r("Bengaluru, Karnataka, India"), "blr")
         self.assertEqual(r("Mumbai, India"), "india")
+        self.assertEqual(r("Lucknow"), "india")
+        self.assertEqual(r("Guntur"), "india")
         self.assertEqual(r("Dubai, United Arab Emirates"), "hub")
         self.assertEqual(r("Singapore"), "hub")
         self.assertEqual(r("London, UK"), "hub")
@@ -101,6 +103,17 @@ class T(unittest.TestCase):
         self.assertEqual([j["id"] for j in jobs], ["greenhouse:acme:1", "greenhouse:acme:3"])
         self.assertGreater(jobs[0]["score"], jobs[1]["score"])
         self.assertEqual(len(jobs[0]["_desc"]), F.JD_MAX)
+
+    def test_broader_roles(self):
+        raw = [{"id": "1", "title": "Director - Programmatic Monetization", "location": "Bangalore", "url": "u", "posted": ""},
+               {"id": "2", "title": "Engineering Manager - Backend", "location": "Bangalore", "url": "u", "posted": ""},
+               {"id": "3", "title": "Head of Corporate Strategy", "location": "Bangalore", "url": "u", "posted": ""},
+               {"id": "4", "title": "Assistant Manager - Control Tower", "location": "Bangalore", "url": "u", "posted": ""}]
+        jobs = {j["id"].split(":")[-1]: j for j in F.build(raw, "Acme", "lever", "inhouse", "", NOW)}
+        self.assertEqual(sorted(jobs), ["1", "3"])
+        self.assertTrue(jobs["1"].get("wide"))
+        self.assertNotIn("wide", jobs["3"])
+        self.assertGreater(jobs["3"]["score"], jobs["1"]["score"])
 
     def test_merge_keeps_first_seen_and_closes(self):
         old = [{"id": "g:a:1", "company": "A", "title": "t", "source": "greenhouse", "score": 50, "first_seen": "2026-12-01T00:00:00+00:00"},

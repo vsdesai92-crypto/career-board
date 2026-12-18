@@ -10,7 +10,7 @@ var LEVEL_NAME={target:'AD / Principal level',near:'Manager level',above:'Partne
 var st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 var manual=[];try{manual=JSON.parse(localStorage.getItem(MKEY))||[]}catch(e){}
 function saveManual(){try{localStorage.setItem(MKEY,JSON.stringify(manual))}catch(e){}}
-var f={cat:'',region:'mine',q:'',fresh:false,hideNear:false,hideSkip:true,hideStale:true,closed:false,mine:false,sort:'score',dir:-1};
+var f={cat:'',region:'mine',q:'',fresh:false,hideNear:false,hideSkip:true,hideStale:true,closed:false,mine:false,wide:false,sort:'score',dir:-1};
 var firms=[],tierOf={},ff='';
 var PAGE=50,page=1,data={jobs:[],sources:[]};
 var $=function(id){return document.getElementById(id)};
@@ -24,7 +24,7 @@ function ageOf(j){return daysAgo(j.posted||j.first_seen)}
 function daysAgo(s){if(!s)return 9999;var d=new Date(s);return isNaN(d)?9999:(Date.now()-d.getTime())/864e5}
 
 // ---- same rules as scripts/fetch_jobs.py, for roles you add by hand
-var R={ncr:/gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad/i,blr:/bengaluru|bangalore/i,india:/india|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|chandigarh|vadodara/i,
+var R={ncr:/gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad/i,blr:/bengaluru|bangalore/i,india:/india|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|chandigarh|vadodara|lucknow|ludhiana|guntur|vellore|bihar|patna|indore|bhopal|nagpur|surat|coimbatore|visakhapatnam|vizag|bhubaneswar|goa|thiruvananthapuram|trivandrum|mysuru|mysore|kerala|karnataka|maharashtra|tamil nadu|gujarat|punjab|uttar pradesh|rajasthan|telangana|haryana|andhra|odisha|madhya pradesh|west bengal|dehradun|kanpur|raipur|ranchi|guwahati/i,
   hub:/dubai|abu dhabi|\buae\b|united arab emirates|riyadh|jeddah|dammam|saudi|\bksa\b|doha|qatar|singapore|london|united kingdom|\buk\b/i,remote:/remote|anywhere|distributed|global|worldwide|work from home|wfh/i};
 function regionOf(l){l=l||'';if(R.ncr.test(l))return 'ncr';if(R.blr.test(l))return 'blr';if(R.india.test(l))return 'india';if(R.hub.test(l))return 'hub';if(R.remote.test(l))return 'remote';return l.trim()?'abroad':'unknown'}
 function levelOf(t){t=(t||'').replace(/cfo advisory|ceo office/ig,' ');if(/associate partner|expert partner|chief of staff/i.test(t))return 'target';
@@ -60,33 +60,11 @@ function firmPanel(){
     c.appendChild(l);g.appendChild(c)});
   box.appendChild(g)}
 
-// ---- search links
-function links(){
-  var box=$('links');
-  var groups=[
-    ['Consulting: Associate Director / Principal','principal associate director consulting energy'],
-    ['Corporate strategy and BD','director corporate strategy energy'],
-    ['Climate and sustainability','associate director sustainability strategy']];
-  var places=[['Gurugram','Gurugram, Haryana, India'],['Bengaluru','Bengaluru, Karnataka, India'],['UAE','United Arab Emirates'],['Saudi Arabia','Saudi Arabia'],['Singapore','Singapore'],['London','London, England, United Kingdom']];
-  groups.forEach(function(gr){
-    var term=gr[1],q=encodeURIComponent(term),qp=term.replace(/ /g,'+');
-    var g=el('div','linkgroup');g.appendChild(el('h4','',gr[0]));var w=el('div','links');
-    places.forEach(function(p){var a=ext(el('a','','LinkedIn, '+p[0]));a.href='https://www.linkedin.com/jobs/search/?keywords='+q+'&location='+encodeURIComponent(p[1])+'&f_TPR=r604800&sortBy=DD';a.setAttribute('aria-label',gr[0]+' on LinkedIn, '+p[0]+' (opens in a new tab)');w.appendChild(a)});
-    [['iimjobs','https://www.google.com/search?q=site%3Aiimjobs.com+'+qp+'&tbs=qdr:w'],
-     ['Naukri, Delhi NCR','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs-in-delhi-ncr?experience=10'],
-     ['Naukri, Bengaluru','https://www.naukri.com/'+term.toLowerCase().replace(/ /g,'-')+'-jobs-in-bengaluru?experience=10'],
-     ['Bayt (Gulf)','https://www.google.com/search?q=site%3Abayt.com+'+qp+'&tbs=qdr:w'],
-     ['Google Jobs','https://www.google.com/search?q='+qp+'+jobs&ibp=htl;jobs']].forEach(function(l){var a=ext(el('a','',l[0]));a.href=l[1];a.setAttribute('aria-label',gr[0]+' on '+l[0]+' (opens in a new tab)');w.appendChild(a)});
-    g.appendChild(w);box.appendChild(g)});
-  var g=el('div','linkgroup');g.appendChild(el('h4','','Climate job boards'));var w=el('div','links');
-  [['Climatebase','https://climatebase.org/jobs?q=strategy'],['Work on Climate (Google)','https://www.google.com/search?q=site%3Aworkonclimate.org+strategy+director'],['Terra.do jobs (Google)','https://www.google.com/search?q=site%3Aterra.do+jobs+strategy+director']].forEach(function(l){var a=ext(el('a','',l[0]));a.href=l[1];w.appendChild(a)});
-  g.appendChild(w);box.appendChild(g)}
-
 // ---- filters
 function chips(host,list,key,label){var w=el('span','seg');w.setAttribute('role','group');w.setAttribute('aria-label',label);list.forEach(function(x){var b=el('button',f[key]===x[0]?'on':'',x[1]);b.type='button';b.setAttribute('aria-pressed',f[key]===x[0]);b.onclick=function(){f[key]=x[0];draw()};w.appendChild(b)});host.appendChild(w)}
 function toggle(host,key,label){var b=el('button','chip'+(f[key]?' on':''),label);b.type='button';b.setAttribute('aria-pressed',!!f[key]);b.onclick=function(){f[key]=!f[key];draw()};host.appendChild(b)}
 function filters(){var h=$('filters');h.innerHTML='';chips(h,CATS,'cat','Role type');chips(h,REGIONS,'region','Location');
-  toggle(h,'fresh','New in 7 days');toggle(h,'hideNear','Hide manager-level');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'mine','Added by me only');
+  toggle(h,'fresh','New in 7 days');toggle(h,'wide','Broader roles');toggle(h,'hideNear','Hide manager-level');toggle(h,'hideSkip','Hide skipped');toggle(h,'hideStale','Hide stale');toggle(h,'closed','Show closed');toggle(h,'mine','Added by me only');
   var q=el('input');q.type='search';q.placeholder='Search company or role';q.setAttribute('aria-label','Search company or role');q.value=f.q;q.oninput=function(){f.q=q.value;page=1;rows()};h.appendChild(q)}
 function inRegion(r){switch(f.region){case 'mine':return r==='ncr'||r==='blr'||r==='hub'||r==='remote';case 'core':return r==='ncr'||r==='blr';case 'india':return r==='ncr'||r==='blr'||r==='india';case 'abroad':return r==='hub'||r==='abroad';default:return true}}
 function pass(j){
@@ -95,6 +73,7 @@ function pass(j){
   if(!j.manual){
     if(f.cat&&j.category!==f.cat)return false;
     if(!inRegion(j.region))return false;
+    if(j.wide&&!f.wide)return false;
     if(f.hideNear&&j.level==='near')return false;
     if(f.fresh&&ageOf(j)>7)return false}
   if(f.hideSkip&&st[j.id]==='Skip')return false;
@@ -115,10 +94,11 @@ function rows(){
     if(tierOf[(j.company||'').toLowerCase()]==='dream')c.appendChild(el('span','badge b-dream','Dream'));
     if(j.manual){var eb=el('button','link st','Added by me · Edit');eb.type='button';eb.onclick=function(){openDlg(j)};c.appendChild(eb)}
     else if(j.curated)c.appendChild(el('div','mute st','from curated list'));
+    else if(j.live)c.appendChild(el('div','mute st','followed board, live'));
     tr.appendChild(c);
     var r=el('td'),u=safeUrl(j.url),t;if(u){t=ext(el('a','',j.title));t.href=u}else t=el('span','',j.title);
     r.appendChild(t);if(CAT_BADGE[j.category]){r.appendChild(document.createTextNode(' '));r.appendChild(el('span','badge b-'+j.category,CAT_BADGE[j.category]))}
-    var sub=[];if(LEVEL_NAME[j.level])sub.push(LEVEL_NAME[j.level]);if(j.note)sub.push(j.note);if(sub.length)r.appendChild(el('div','mute st',sub.join(' · ')));
+    var sub=[];if(LEVEL_NAME[j.level])sub.push(LEVEL_NAME[j.level]);if(j.wide)sub.push('Broader match');if(j.note)sub.push(j.note);if(sub.length)r.appendChild(el('div','mute st',sub.join(' · ')));
     var mg=el('a','st','Draft a message');mg.href='messages.html?job='+encodeURIComponent(j.id);r.appendChild(el('div','')).appendChild(mg);tr.appendChild(r);
     var lo=el('td','where',j.location||'–');if(REGION_NAME[j.region]&&j.region!=='abroad')lo.title=REGION_NAME[j.region];tr.appendChild(lo);
     var d=ageOf(j),ag=el('td','st mute',(j.closed_on?'closed ':'')+(d>9000?'–':(j.posted?(j.source==='greenhouse'?'updated ':''):'seen ')+(d<1?'today':Math.floor(d)+'d ago')));
@@ -149,12 +129,13 @@ exp.onclick=function(){var a=document.createElement('a');a.href=URL.createObject
 
 // ---- add / edit a role you found elsewhere (kept in this browser only)
 var dlg=$('mdlg'),mEdit=null;
-function openDlg(job){mEdit=job||null;$('mt').textContent=job?'Edit role':'Add a role';
-  $('mco').value=job?job.company:'';$('mti').value=job?job.title:'';$('mlo').value=job?job.location:'';$('mur').value=job?job.url:'';
-  $('mcat').value=job?job.category:'consult';$('mde').value=job?job.desc||'':'';$('mno').value=job?job.note||'':'';
-  $('mdel').style.display=job?'':'none';$('merr').textContent='';dlg.showModal();$('mco').focus()}
+function openDlg(job,pre){mEdit=job||null;var v=job||pre||{};$('mt').textContent=job?'Edit role':'Add a role';
+  $('mco').value=v.company||'';$('mti').value=v.title||'';$('mlo').value=v.location||'';$('mur').value=v.url||'';$('mfmsg').dataset.msg||($('mfmsg').dataset.msg=$('mfmsg').textContent);$('mfmsg').textContent=$('mfmsg').dataset.msg;
+  $('mcat').value=v.category||'consult';$('mde').value=v.desc||'';$('mno').value=v.note||'';
+  $('mdel').style.display=job?'':'none';$('merr').textContent='';dlg.showModal();(v.company?$('mti'):$('mur')).focus()}
 function uid(){return (window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2)}
 $('addJob').onclick=function(){openDlg(null)};
+document.querySelectorAll('[data-add]').forEach(function(b){b.onclick=function(){openDlg(null)}});
 $('mcancel').onclick=function(){dlg.close()};
 $('mco').onchange=function(){var v=$('mco').value.trim().toLowerCase(),fm=firms.find(function(x){return x.name.toLowerCase()===v||(x.short||'').toLowerCase()===v});if(fm&&!mEdit)$('mcat').value=fm.type};
 $('mdel').onclick=function(){if(mEdit&&confirm('Delete this role you added?')){manual=manual.filter(function(x){return x.id!==mEdit.id});data.jobs=data.jobs.filter(function(x){return x.id!==mEdit.id});delete st[mEdit.id];saveManual();save();dlg.close();draw()}};
@@ -165,17 +146,24 @@ $('mform').onsubmit=function(e){e.preventDefault();
   var lo=$('mlo').value.trim();
   var rec={id:mEdit?mEdit.id:'manual:'+uid(),manual:true,company:co,title:ti,location:lo,url:url,category:$('mcat').value,region:regionOf(lo),level:levelOf(ti),
     first_seen:mEdit?mEdit.first_seen:new Date().toISOString(),posted:'',source:'manual',curated:false,desc:$('mde').value.trim().slice(0,12000),note:$('mno').value.trim().slice(0,300)};
-  rec.score=scoreOf(rec);
+  rec.score=scoreOf(rec);if(mEdit&&mEdit.fromLive)rec.fromLive=mEdit.fromLive;
   if(mEdit){manual=manual.map(function(x){return x.id===rec.id?rec:x});data.jobs=data.jobs.map(function(x){return x.id===rec.id?rec:x})}
   else{manual.unshift(rec);data.jobs.unshift(rec)}
   saveManual();dlg.close();f.mine=false;draw();if(window.Sync)Sync.changed('jobs')};
-links();
+// ---- used by jobsearch.js: add-form prefill and rows from boards you follow
+var live=[];
+window.Jobs={regionOf:regionOf,levelOf:levelOf,scoreOf:scoreOf,firms:function(){return firms},
+  add:function(pre){openDlg(null,pre)},
+  have:function(url){return data.jobs.some(function(j){return j.url&&j.url===url})},
+  setLive:function(list){var urls={};data.jobs.forEach(function(j){if(!j.live&&j.url)urls[j.url]=1});
+    data.jobs=data.jobs.filter(function(j){return !j.live});live=list.filter(function(j){return !urls[j.url]});
+    live.forEach(function(j){j.score=scoreOf(j)-(j.wide?15:0)});data.jobs=data.jobs.concat(live);rows()}};
 if(window.Sync)Sync.mount(document.querySelector('.bar'));if(window.Theme)Theme.mount(document.querySelector('.bar'));
 fetch('data/firms.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){firms=d.firms||[];
   firms.forEach(function(x){tierOf[x.name.toLowerCase()]=x.tier;if(x.short)tierOf[x.short.toLowerCase()]=x.tier});
   var dl=$('firmNames');firms.forEach(function(x){var o=el('option');o.value=x.name;dl.appendChild(o)});
   manual.forEach(function(j){j.score=scoreOf(j)});firmPanel();rows()}).catch(function(){$('firms').textContent='Could not load data/firms.json.'});
-fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;data.jobs=manual.concat(data.jobs||[]);
+fetch('data/jobs.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){data=j;data.jobs=manual.concat(data.jobs||[]).concat(live);
   $('gen').textContent=j.generated_at?'Feed updated '+j.generated_at.slice(0,16).replace('T',' ')+' UTC. Fit score is a sorting aid, not a verdict.':'';draw();sources()})
  .catch(function(e){data={jobs:manual.slice(),sources:[]};$('gen').textContent='Could not load data/jobs.json ('+e.message+'). If you opened the file directly, serve the folder (python3 -m http.server).';draw()});
 })();

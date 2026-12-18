@@ -18,9 +18,22 @@
 <th data-k="first_seen"><button type="button">Age<span class="arr" aria-hidden="true"></span></button></th>
 <th class="plain">Status</th></tr></thead><tbody id="rows"></tbody></table></div>
 <nav class="pager" id="pagerBot" aria-label="Pages of roles (bottom)"></nav>
-<details open><summary>Search India and abroad: LinkedIn, Naukri, iimjobs</summary>
-<p class="mute st">Most India roles at consulting firms and energy companies are only on these sites and on firms' own careers pages, which the feed cannot read. Each link opens the site's own search for senior strategy roles, newest first where the site supports it. Found one? Add it with <b>+ Add a role</b> so it gets a fit score, a status and a message draft.</p>
+<details open id="searchBox"><summary>Search job sites: India and abroad</summary>
+<p class="mute st">Pick a role, the places, and the sites. Each link opens that site's own search. Most India roles at consulting firms and energy companies are only on these sites and on firms' careers pages, which the feed cannot read. Found one? <button type="button" class="link" data-add>+ Add a role</button>, or paste its link there and press <b>Fill in from link</b>.</p>
+<div class="sb">
+<div class="sb-row"><label for="sbPreset">Role</label><select id="sbPreset"></select><label for="sbQ" class="vh">Keywords</label><input type="search" id="sbQ" maxlength="120" placeholder="Your own keywords"></div>
+<div class="sb-row"><span class="sb-l">Places</span><div class="chipset" id="sbPlaces" role="group" aria-label="Places"></div></div>
+<div class="sb-row"><span class="sb-l">Sites</span><div class="chipset" id="sbSites" role="group" aria-label="Sites"></div></div>
+<div class="sb-row"><span class="sb-l">Options</span><div class="chipset" id="sbOpts" role="group" aria-label="Options"></div></div>
+</div>
 <div id="links"></div></details>
+<details open id="boardBox"><summary>Search a company's own job board</summary>
+<p class="mute st">Reads the live job board of any company that uses Greenhouse, Lever or Ashby (many start-ups, energy and climate firms, tech companies). Type the company name or paste a link to one of its postings. <b>Follow</b> a board to add its senior roles to the table above every time you open this page; nothing is stored outside this browser.</p>
+<form class="sb" id="bForm"><div class="sb-row"><label for="bCo">Company</label><input type="text" id="bCo" required maxlength="200" placeholder="e.g. Rondo Energy, or a posting link"><label for="bQ" class="vh">Keywords in the role</label><input type="search" id="bQ" maxlength="80" placeholder="Keywords in the role (optional)"><button class="primary" id="bGo">Search board</button></div>
+<div class="sb-row"><span class="sb-l">Show</span><div class="chipset" id="bOpts" role="group" aria-label="Which roles"></div></div></form>
+<p class="st" id="bMsg" role="status" aria-live="polite"></p>
+<div id="bRes"></div>
+<div id="bFollow"></div></details>
 <details open><summary>Target firms: careers pages and searches</summary>
 <p class="mute st">Most consulting firms post on their own careers sites, which have no public feed. Check your dream firms here weekly, and add anything relevant with <b>+ Add a role</b>. The list is in <code>site/data/firms.json</code>.</p>
 <div class="filters inline" id="firmFilters" role="group" aria-label="Firm filters"></div>
@@ -29,14 +42,14 @@
 <p class="note">Fit score = seniority (Associate Director / Principal highest), location (Delhi NCR and Bengaluru highest, then Gulf, Singapore and London), sector (energy, climate, industrials) and firm tier. It is a sorting aid, not a verdict. Your statuses (Saved / Applied / Interview / Offer / Skip / Stale) are stored in this browser; with <b>Sheet sync</b> on they are also copied to your own Google Sheet. Mark a role <b>Stale</b> when the posting has gone; it is hidden by default.</p>
 <dialog id="mdlg" aria-labelledby="mt"><form method="dialog" id="mform"><h3 id="mt">Add a role</h3>
 <p class="st mute">For a role you found elsewhere (a firm's careers page, LinkedIn, a headhunter, a referral). It is kept in this browser and shows in the table whatever the filters. Paste the description to use it in Resume and Messages.</p>
-<div class="fields"><div><label for="mco">Company *</label><input type="text" id="mco" required maxlength="120" list="firmNames"></div>
+<div class="fields"><div class="full"><label for="mur">Link to the posting</label><div class="inrow"><input type="text" id="mur" maxlength="500" placeholder="https://"><button type="button" id="mfill">Fill in from link</button></div><p class="st mute" id="mfmsg" aria-live="polite">Links to Greenhouse, Lever and Ashby postings fill in the role, place and full description. For other sites, fill in the rest by hand.</p></div>
+<div><label for="mco">Company *</label><input type="text" id="mco" required maxlength="120" list="firmNames"></div>
 <div><label for="mti">Role *</label><input type="text" id="mti" required maxlength="200"></div>
 <div><label for="mlo">Location</label><input type="text" id="mlo" maxlength="120" placeholder="Gurugram, hybrid"></div>
 <div><label for="mcat">Type</label><select id="mcat"><option value="consult">Consulting firm</option><option value="energy">Energy / climate consultancy</option><option value="inhouse">In-house strategy / BD</option><option value="other">Other</option></select></div>
-<div class="full"><label for="mur">Link to the posting</label><input type="text" id="mur" maxlength="500" placeholder="https://"></div>
 <div class="full"><label for="mde">Job description (optional, for Resume and Messages)</label><textarea id="mde" rows="5" maxlength="12000"></textarea></div>
 <div class="full"><label for="mno">Note (optional)</label><input type="text" id="mno" maxlength="300" placeholder="Via headhunter..., referral from..., closes on..."></div></div>
 <datalist id="firmNames"></datalist>
 <p class="st err" id="merr" role="alert"></p>
 <div class="row"><button type="button" class="del link danger" id="mdel">Delete</button><button type="button" id="mcancel">Cancel</button><button class="primary" id="msave" value="ok">Save</button></div></form></dialog>
-<script src="assets/sync.js"></script><script src="assets/jobs.js"></script></body></html>
+<script src="assets/sync.js"></script><script src="assets/jobs.js"></script><script src="assets/jobsearch.js"></script></body></html>

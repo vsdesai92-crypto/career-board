@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T13:07:59+00:00",
+ "generated_at": "2026-12-18T13:25:48+00:00",
  "sources": [
   {
    "name": "Baringa",
    "ats": "greenhouse",
    "status": "ok",
-   "count": 41,
+   "count": 42,
    "error": ""
   },
   {
@@ -26,7 +26,7 @@
    "name": "Watershed",
    "ats": "ashby",
    "status": "ok",
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
@@ -40,42 +40,42 @@
    "name": "Fervo Energy",
    "ats": "greenhouse",
    "status": "ok",
-   "count": 1,
+   "count": 5,
    "error": ""
   },
   {
    "name": "Form Energy",
    "ats": "ashby",
    "status": "ok",
-   "count": 0,
+   "count": 2,
    "error": ""
   },
   {
    "name": "Paytm",
    "ats": "lever",
    "status": "ok",
-   "count": 2,
+   "count": 10,
    "error": ""
   },
   {
    "name": "Meesho",
    "ats": "lever",
    "status": "ok",
-   "count": 3,
+   "count": 7,
    "error": ""
   },
   {
    "name": "InMobi",
    "ats": "greenhouse",
    "status": "ok",
-   "count": 5,
+   "count": 12,
    "error": ""
   },
   {
    "name": "CRED",
    "ats": "lever",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "error": ""
   }
  ],
@@ -94,7 +94,7 @@
    "curated": false,
    "score": 93,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5045409101",
@@ -110,7 +110,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5045425101",
@@ -126,7 +126,7 @@
    "curated": false,
    "score": 90,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:rondo-energy:4718583006",
@@ -142,7 +142,7 @@
    "curated": false,
    "score": 86,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5001033101",
@@ -158,7 +158,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4957337101",
@@ -174,7 +174,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5014029101",
@@ -190,7 +190,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5058529101",
@@ -206,7 +206,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4956350101",
@@ -222,7 +222,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4939661101",
@@ -238,7 +238,7 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5009721101",
@@ -254,7 +254,41 @@
    "curated": false,
    "score": 78,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8179385",
+   "company": "InMobi",
+   "title": "Director - Programmatic Monetization",
+   "location": "Bangalore",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8179385",
+   "posted": "2026-12-01T01:29:27-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 78,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:f6cf73fc-27e3-4a51-a25d-df54bbe47fab",
+   "company": "Paytm",
+   "title": "Deputy General Manager - Product Analyst Lead",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://jobs.lever.co/paytm/f6cf73fc-27e3-4a51-a25d-df54bbe47fab",
+   "posted": "2026-09-14T05:54:37+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 78,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:inmobi:8432989",
@@ -270,7 +304,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:inmobi:8354828",
@@ -286,7 +320,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "lever:meesho:90bd9dc0-07c0-4461-8d02-4a562eb87004",
@@ -302,7 +336,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "lever:meesho:ad655bf5-ca64-456f-a7b5-7ce88216b32f",
@@ -318,7 +352,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "lever:meesho:dea44a88-b138-4ef0-87b0-ed8440b0a331",
@@ -334,7 +368,7 @@
    "curated": false,
    "score": 76,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4960649101",
@@ -350,7 +384,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5007150101",
@@ -366,7 +400,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5007746101",
@@ -382,7 +416,7 @@
    "curated": false,
    "score": 73,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:climate-impact-x:5079053101",
@@ -398,7 +432,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:inmobi:8223012",
@@ -414,7 +448,7 @@
    "curated": false,
    "score": 69,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4952903101",
@@ -430,7 +464,7 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4963441101",
@@ -446,7 +480,7 @@
    "curated": false,
    "score": 67,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4778762101",
@@ -462,7 +496,7 @@
    "curated": false,
    "score": 65,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:fervo-energy:4431832009",
@@ -478,7 +512,7 @@
    "curated": false,
    "score": 63,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "lever:paytm:dcb4b151-091f-4e1a-abbd-93b188b8eefa",
@@ -494,7 +528,7 @@
    "curated": false,
    "score": 63,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4809722101",
@@ -510,7 +544,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4892307101",
@@ -526,7 +560,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5031183101",
@@ -542,7 +576,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4999441101",
@@ -558,7 +592,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4924538101",
@@ -574,7 +608,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5040557101",
@@ -590,7 +624,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4859009101",
@@ -606,7 +640,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5043483101",
@@ -622,7 +656,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5072600101",
@@ -638,7 +672,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5027333101",
@@ -654,7 +688,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5077982101",
@@ -670,7 +704,7 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4932877101",
@@ -686,7 +720,211 @@
    "curated": false,
    "score": 61,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:cred:224c14b0-0317-4512-b380-60c8acb2d4c2",
+   "company": "CRED",
+   "title": "issuance growth lead",
+   "location": "bengaluru",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/cred/224c14b0-0317-4512-b380-60c8acb2d4c2",
+   "posted": "2026-10-30T10:01:19+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8141436",
+   "company": "InMobi",
+   "title": "Lead Analyst - Programmatic Buying",
+   "location": "Bangalore",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8141436",
+   "posted": "2026-12-01T01:29:27-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:meesho:bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
+   "company": "Meesho",
+   "title": "Senior Manager - COE",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
+   "posted": "2026-11-23T05:24:37+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:meesho:3a980a2a-6ae4-4738-b06d-9c6483526992",
+   "company": "Meesho",
+   "title": "Senior Manager - Commerce Platform",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/3a980a2a-6ae4-4738-b06d-9c6483526992",
+   "posted": "2025-09-08T06:40:08+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:meesho:88aadd70-f5cb-473b-830f-9c15c8ab00e8",
+   "company": "Meesho",
+   "title": "Senior Manager - Financial Services",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/88aadd70-f5cb-473b-830f-9c15c8ab00e8",
+   "posted": "2026-12-09T07:47:50+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:meesho:304e4b71-20d4-4dc1-ada3-42704198be95",
+   "company": "Meesho",
+   "title": "Senior Manager Control Tower",
+   "location": "Bangalore, Karnataka",
+   "region": "blr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95",
+   "posted": "2026-12-17T13:04:21+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:4c41d1d2-ed6b-4726-95b8-beb76999ee26",
+   "company": "Paytm",
+   "title": "Analytics Lead- User Growth I Exp- 8- 10 Years",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/4c41d1d2-ed6b-4726-95b8-beb76999ee26",
+   "posted": "2026-09-15T18:40:47+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:e5145511-6cbd-4168-a5ad-24bc925487db",
+   "company": "Paytm",
+   "title": "Enterprise GTM Lead, Inference and Agentic AI",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/e5145511-6cbd-4168-a5ad-24bc925487db",
+   "posted": "2026-04-29T07:28:50+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:a7a72070-3781-4d2d-be10-672a6e750542",
+   "company": "Paytm",
+   "title": "PPSL - Growth Manager - EMI",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/a7a72070-3781-4d2d-be10-672a6e750542",
+   "posted": "2026-11-19T11:07:06+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:6693ab3d-ac11-4251-83fd-3ecf286a4ba8",
+   "company": "Paytm",
+   "title": "Program Manager - Global Expansion",
+   "location": "Noida, Uttar Pradesh",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/6693ab3d-ac11-4251-83fd-3ecf286a4ba8",
+   "posted": "2026-10-20T08:48:15+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:12c936fe-3718-42c4-b9d6-5c48a3b54e17",
+   "company": "Paytm",
+   "title": "Revenue Manager",
+   "location": "Gurugram, Haryana",
+   "region": "ncr",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/12c936fe-3718-42c4-b9d6-5c48a3b54e17",
+   "posted": "2026-06-12T06:37:53+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 61,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "ashby:watershed:eed23f8f-25aa-4dcd-ada5-c1c0653d0a54",
+   "company": "Watershed",
+   "title": "Implementation lead",
+   "location": "London (Remote)",
+   "region": "hub",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.ashbyhq.com/Watershed/eed23f8f-25aa-4dcd-ada5-c1c0653d0a54",
+   "posted": "2026-11-05T21:40:15.533+00:00",
+   "source": "ashby",
+   "curated": false,
+   "score": 54,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4810242101",
@@ -702,7 +940,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4999137101",
@@ -718,7 +956,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4854872101",
@@ -734,7 +972,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4896856101",
@@ -750,7 +988,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4956569101",
@@ -766,7 +1004,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5008908101",
@@ -782,7 +1020,7 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5030770101",
@@ -798,7 +1036,58 @@
    "curated": false,
    "score": 50,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:fervo-energy:4459143009",
+   "company": "Fervo Energy",
+   "title": "Head of Origination",
+   "location": "Houston, TX",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4459143009",
+   "posted": "2026-12-15T17:46:03-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 48,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8418619",
+   "company": "InMobi",
+   "title": "Director Product Management",
+   "location": "san-mateo",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "target",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8418619",
+   "posted": "2026-12-09T04:21:40-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 48,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:baringa:5035162101",
+   "company": "Baringa",
+   "title": "Operations Lead",
+   "location": "London, United Kingdom",
+   "region": "hub",
+   "category": "energy",
+   "level": "near",
+   "url": "https://job-boards.eu.greenhouse.io/baringa/jobs/5035162101",
+   "posted": "2026-12-01T07:20:48-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 46,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:inmobi:8119130",
@@ -814,7 +1103,7 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:inmobi:8472778",
@@ -830,7 +1119,41 @@
    "curated": false,
    "score": 46,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:8ea991c7-69ba-4e18-9d8f-10165b7586e6",
+   "company": "Paytm",
+   "title": "Business Manager - F&O - Paytm Money",
+   "location": "Mumbai, Maharashtra",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/8ea991c7-69ba-4e18-9d8f-10165b7586e6",
+   "posted": "2026-05-26T04:55:57+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 46,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "lever:paytm:5a4d9ea3-feea-405d-b36e-ae8def1a9e06",
+   "company": "Paytm",
+   "title": "Senior Manager-ERM - Paytm Money",
+   "location": "Mumbai, Maharashtra",
+   "region": "india",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.lever.co/paytm/5a4d9ea3-feea-405d-b36e-ae8def1a9e06",
+   "posted": "2026-06-05T07:41:47+00:00",
+   "source": "lever",
+   "curated": false,
+   "score": 46,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4872194101",
@@ -846,7 +1169,7 @@
    "curated": false,
    "score": 42,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5040076101",
@@ -862,7 +1185,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5040202101",
@@ -878,7 +1201,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:4983228101",
@@ -894,7 +1217,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5073870101",
@@ -910,7 +1233,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5011389101",
@@ -926,7 +1249,7 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
   },
   {
    "id": "greenhouse:baringa:5011431101",
@@ -942,7 +1265,177 @@
    "curated": false,
    "score": 38,
    "first_seen": "2026-12-18T13:07:59+00:00",
-   "last_seen": "2026-12-18T13:07:59+00:00"
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:fervo-energy:4474295009",
+   "company": "Fervo Energy",
+   "title": "Asset Manager, Market Asset Operations",
+   "location": "Houston, TX",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4474295009",
+   "posted": "2026-12-15T17:46:03-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:fervo-energy:4471795009",
+   "company": "Fervo Energy",
+   "title": "Manager, Land Portfolio",
+   "location": "Salt Lake City, UT",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4471795009",
+   "posted": "2026-12-15T17:46:03-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:fervo-energy:4455441009",
+   "company": "Fervo Energy",
+   "title": "Senior Manager, Commercial Contracts",
+   "location": "Houston, TX",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4455441009",
+   "posted": "2026-12-15T17:46:03-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "ashby:form-energy:4124375d-ffc0-403a-9b45-6e982234f2bf",
+   "company": "Form Energy",
+   "title": "Senior Program Manager, Electrodes",
+   "location": "Somerville, MA",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.ashbyhq.com/formenergy/4124375d-ffc0-403a-9b45-6e982234f2bf",
+   "posted": "2026-09-09T19:30:42.103+00:00",
+   "source": "ashby",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "ashby:form-energy:79a9ab03-79b2-4e3f-ba7c-47c59c0014a2",
+   "company": "Form Energy",
+   "title": "Supplier Operations Manager, Hardware Components",
+   "location": "Berkeley, CA",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.ashbyhq.com/formenergy/79a9ab03-79b2-4e3f-ba7c-47c59c0014a2",
+   "posted": "2026-10-19T15:53:48.824+00:00",
+   "source": "ashby",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8281290",
+   "company": "InMobi",
+   "title": "Lead Client Growth Manager - Tokyo, Japan",
+   "location": "Tokyo, Japan",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8281290",
+   "posted": "2026-12-10T01:47:57-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:7979960",
+   "company": "InMobi",
+   "title": "Lead Client Growth Manager – Performance",
+   "location": "San Mateo, CA",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/7979960",
+   "posted": "2026-12-16T14:14:43-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8222901",
+   "company": "InMobi",
+   "title": "Manager, Ad Operations",
+   "location": "New York, NY",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8222901",
+   "posted": "2026-12-01T01:29:27-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "greenhouse:inmobi:8165373",
+   "company": "InMobi",
+   "title": "Senior Manager, Revenue Operations - Exchange",
+   "location": "New York, NY",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8165373",
+   "posted": "2026-12-01T01:29:27-05:00",
+   "source": "greenhouse",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
+  },
+  {
+   "id": "ashby:watershed:11a50142-6269-4075-a4eb-035cc18eb333",
+   "company": "Watershed",
+   "title": "GTM enablement manager",
+   "location": "San Francisco",
+   "region": "abroad",
+   "category": "inhouse",
+   "level": "near",
+   "url": "https://jobs.ashbyhq.com/Watershed/11a50142-6269-4075-a4eb-035cc18eb333",
+   "posted": "2026-12-03T19:37:42.117+00:00",
+   "source": "ashby",
+   "curated": false,
+   "score": 31,
+   "wide": true,
+   "first_seen": "2026-12-18T13:25:48+00:00",
+   "last_seen": "2026-12-18T13:25:48+00:00"
   }
  ]
 }

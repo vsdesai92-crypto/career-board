@@ -49,7 +49,7 @@ SECTOR = re.compile(r"energy|power|utilit|oil|gas\b|lng|renewable|solar|wind|hyd
 
 NCR = re.compile(r"gurgaon|gurugram|noida|new delhi|delhi|\bncr\b|faridabad", re.I)
 BLR = re.compile(r"bengaluru|bangalore", re.I)
-INDIA = re.compile(r"india|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|chandigarh|vadodara|\bind\b", re.I)
+INDIA = re.compile(r"india|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|chandigarh|vadodara|lucknow|ludhiana|guntur|vellore|bihar|patna|indore|bhopal|nagpur|surat|coimbatore|visakhapatnam|vizag|bhubaneswar|goa|thiruvananthapuram|trivandrum|mysuru|mysore|kerala|karnataka|maharashtra|tamil nadu|gujarat|punjab|uttar pradesh|rajasthan|telangana|haryana|andhra|odisha|madhya pradesh|west bengal|dehradun|kanpur|raipur|ranchi|guwahati|\bind\b", re.I)
 HUBS = re.compile(r"dubai|abu dhabi|\buae\b|united arab emirates|riyadh|jeddah|dammam|saudi|\bksa\b|doha|qatar|singapore|london|united kingdom|\buk\b", re.I)
 REMOTE_WORDS = re.compile(r"remote|anywhere|distributed|global|worldwide|work from home|wfh", re.I)
 
@@ -265,17 +265,40 @@ ATS = {
 }
 
 
+WIDE_OUT = re.compile(r"engineer|developer|devops|\bdba\b|data scien|machine learning|\bml\b|\bai\b engineer|security|investigation|\bhr\b|hrbp|human resources|people partner|talent|recruit|"
+                      r"compensation|payroll|industrial relations|legal|counsel|compliance|regulatory|\btax|accounting|audit|reporting|controller|treasury|credit|risk|collection|"
+                      r"\bkam\b|key account|account manag|account director|sales|marketing|brand|copy|design|product manager|product marketing|\bpm\b|"
+                      r"finance|fne|fulfil|last mile|logistics|warehouse|transportation|facilit|workspace|executive assistant|trainer|production|"
+                      r"customer|support|service desk|it manager|qa\b|quality assurance|test|technician|field|site manager|plant|construction|drilling|geolog|scientist|"
+                      r"billing|incident|architect|technical|supply|procurement|purchase|sourcing|category manager|hotel|campaign|affiliate|employee relations|\bvp, people|quality|"
+                      r"commissioning|maintenance|safety|ehs|hse|electrical|mechanical|permitting|interconnection|program management|programme management|project manag", re.I)
+
+
+def wide_ok(title):
+    """Broader net, shown only when asked for: senior roles that are not plainly another function
+    (engineering, sales, HR, finance, legal, operations on the ground)."""
+    t = title or ""
+    return level_of(t) in ("target", "near") and not WIDE_OUT.search(t)
+
+
 def build(raw, company, ats, kind, tier, now):
-    """Filter raw postings to target roles and attach category, level, region and fit score."""
+    """Filter raw postings to target roles and attach category, level, region and fit score.
+    Senior roles outside strategy are kept too, marked wide, with a lower score."""
     jobs = []
     for r in raw:
         cat = classify(r["title"], kind)
+        wide = False
         if not cat:
-            continue
+            if not wide_ok(r["title"]):
+                continue
+            cat, wide = (kind if kind in TYPES else "other"), True
         j = {"id": f"{ats}:{company}:{r['id']}".lower().replace(" ", "-"), "company": company, "title": r["title"],
              "location": r["location"], "region": region_of(r["location"]), "category": cat, "level": level_of(r["title"]),
              "url": r["url"], "posted": r["posted"], "source": ats, "curated": False, "_desc": (r.get("desc") or "")[:JD_MAX]}
         j["score"] = score(j, tier)
+        if wide:
+            j["wide"] = True
+            j["score"] = max(0, j["score"] - 15)
         jobs.append(j)
     return jobs
 
